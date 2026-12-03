@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O que dá para comprar com cada tipo de cota | Gross Negócios</title>
+<meta name="description" content="A régua do consórcio: cota de imóvel compra imóvel,
+terreno, construção, reforma e fazenda. Cota de veículo compra carro, caminhão, trator,
+colheitadeira e placas solares. Base: Resolução BCB 285/2023.">
+<meta property="og:title" content="O que dá para comprar com cada cota">
+<meta property="og:description" content="Cota de imóvel, cota de veículo e máquina,
+cota de bem móvel. O que cada uma compra e o que não compra.">
+<meta property="og:type" content="article">
+<style>
+:root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-claro:#6EBA57;--claro:#f7fbf6;
+--grafite:#121212;--cinza:#6b7280;--borda:#e4ece2;--sombra:0 2px 12px rgba(43,99,39,.09);
+--ruim:#b0342a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+background:var(--claro);color:var(--grafite);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--borda);padding:13px 0}
+.hd{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.hd img{height:38px}
+.hd a{background:var(--verde);color:#fff;padding:9px 15px;border-radius:9px;
+text-decoration:none;font-weight:700;font-size:.85rem}
+.hero{background:linear-gradient(140deg,var(--verde-esc),var(--verde));color:#fff;
+padding:34px 0 30px}
+.hero h1{font-size:1.9rem;line-height:1.15;margin-bottom:10px;max-width:750px}
+.hero p{font-size:1rem;opacity:.95;max-width:660px}
+.hero .regra{margin-top:16px;background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);border-radius:11px;padding:13px 16px;
+font-size:.9rem;max-width:720px}
+.hero .regra b{font-weight:800}
+h2.sec{font-size:1.24rem;margin:30px 0 6px}
+h2.sec+p{color:var(--cinza);font-size:.92rem;margin-bottom:14px}
+.seg{background:#fff;border:1px solid var(--borda);border-radius:15px;
+box-shadow:var(--sombra);margin-bottom:14px;overflow:hidden}
+.seg .tp{padding:16px 20px 13px;border-bottom:1px solid var(--borda);
+display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.seg .tp h3{font-size:1.1rem;margin-bottom:3px}
+.seg .tp .base{font-size:.72rem;color:var(--cinza);font-family:ui-monospace,monospace}
+.seg .tp .val{font-size:.72rem;font-weight:800;letter-spacing:.04em;
+text-transform:uppercase;padding:3px 9px;border-radius:6px;
+background:#eef7ec;color:var(--verde-esc);white-space:nowrap}
+.seg .bd{display:grid;grid-template-columns:1fr 1fr}
+.seg .cl{padding:15px 20px}
+.seg .cl+.cl{border-left:1px solid var(--borda);background:#fdfefd}
+.seg .cl h4{font-size:.73rem;text-transform:uppercase;letter-spacing:.05em;
+margin-bottom:9px;font-weight:800}
+.seg .cl h4.s{color:var(--verde-esc)}
+.seg .cl h4.n{color:var(--ruim)}
+.seg ul{list-style:none}
+.seg li{font-size:.87rem;padding-left:17px;position:relative;margin-bottom:5px;color:#374151}
+.seg .cl h4.s+ul li:before{content:"✓";position:absolute;left:0;
+color:var(--verde);font-weight:800}
+.seg .cl h4.n+ul li:before{content:"✕";position:absolute;left:0;
+color:var(--ruim);font-weight:800}
+.seg .cd{padding:13px 20px;border-top:1px solid var(--borda);background:#fbfdfa;
+font-size:.8rem;color:#4b5563}
+.seg .cd b{color:var(--grafite)}
+.seg .cd li{margin-bottom:4px;font-size:.8rem}
+.cx-pergunta{background:#fff;border:2px solid var(--verde);border-radius:15px;
+padding:22px;margin:22px 0;box-shadow:var(--sombra)}
+.cx-pergunta h3{font-size:1.14rem;margin-bottom:6px}
+.cx-pergunta p{font-size:.9rem;color:#4b5563;margin-bottom:14px}
+.op{display:block;width:100%;text-align:left;background:#f7fbf6;border:1.5px solid var(--borda);
+border-radius:11px;padding:13px 16px;margin-bottom:9px;cursor:pointer;
+font-family:inherit;font-size:.94rem;color:var(--grafite)}
+.op:hover{border-color:var(--verde);background:#eef7ec}
+.op b{display:block;margin-bottom:2px}
+.op span{font-size:.8rem;color:var(--cinza)}
+#resp{display:none;margin-top:14px;padding:15px 17px;border-radius:11px;font-size:.92rem}
+#resp.ok{background:#dcfce7;border:1px solid #86efac;color:#166534}
+#resp.no{background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d}
+.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:11px;
+padding:14px 16px;font-size:.83rem;color:#78350f;margin:16px 0;line-height:1.55}
+.aviso b{color:#7c2d12}
+.aviso.ruim{background:#fef2f2;border-color:#fecaca;color:#7f1d1d}
+.card{background:#fff;border:1px solid var(--borda);border-radius:14px;
+padding:20px;box-shadow:var(--sombra);margin:18px 0}
+.f{margin-top:12px}
+.f label{display:block;font-size:.8rem;font-weight:700;margin-bottom:5px;color:#374151}
+.f input,.f select{width:100%;padding:11px 13px;border:1px solid #d5e0d2;
+border-radius:9px;font-size:.95rem;font-family:inherit;background:#fff}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fb{width:100%;margin-top:16px;background:var(--verde);color:#fff;border:none;
+padding:13px;border-radius:10px;font-size:.98rem;font-weight:800;cursor:pointer;
+font-family:inherit}
+footer{background:#121212;color:#c9c9c9;padding:24px 0;font-size:.79rem;margin-top:30px}
+footer b{color:#fff}
+@media(max-width:700px){.hero h1{font-size:1.4rem}.seg .bd{grid-template-columns:1fr}
+.seg .cl+.cl{border-left:none;border-top:1px solid var(--borda)}.f2{grid-template-columns:1fr}}
+</style></head><body>
+
+<header><div class="wrap hd">
+  <img src="logo-gross-120.png" alt="Gross Negócios">
+  <a href="#cotar">Tenho essa dúvida</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Cota de veículo não compra imóvel. E imóvel não compra trator.</h1>
+  <p>É a pergunta que mais aparece: "com essa cota eu compro tal coisa?" A
+  resposta tem regra, e ela está no Banco Central — não no vendedor.</p>
+  <div class="regra">
+    <b>A regra em uma linha:</b> o grupo tem <b>uma categoria</b>, e o crédito
+    compra qualquer bem <b>da mesma categoria</b> do contrato. Nunca atravessa.
+    Mas <b>dentro</b> da categoria você troca à vontade.
+  </div>
+</div></div>
+
+<div class="wrap">
+
+  <h2 class="sec">As quatro categorias</h2>
+  <p>Do que se compra mais, para o que se compra menos.</p>
+  
+    <div class="seg">
+      <div class="tp">
+        <div><h3>Bem imóvel</h3><div class="base">Res. BCB 285/2023, art. 5º, I · art. 15, I, 'c' e 'd'</div></div>
+        <div class="val">Cota de imóvel</div>
+      </div>
+      <div class="bd">
+        <div class="cl"><h4 class="s">Compra</h4><ul><li>imóvel construído (urbano ou rural)</li><li>imóvel na planta</li><li>terreno — inclusive com uso para construção</li><li>construção</li><li>reforma e ampliação</li><li>fazenda, sítio, chácara, rancho (imóvel rural)</li><li>galpão, armazém, imóvel comercial ou industrial (desde que não vinculado a operação ativa, conforme a administradora)</li><li>imóvel em empreendimento imobiliário</li><li>fração ideal, desde que para a totalidade do bem (conforme a administradora)</li></ul></div>
+        <div class="cl"><h4 class="n">Não compra</h4><ul><li>carro, camionete, caminhão, trator ou qualquer veículo</li><li>máquina agrícola ou implemento solto</li><li>bem móvel novo em geral</li><li>serviço que não seja ligado à obra do imóvel</li></ul></div>
+      </div>
+      <div class="cd"><b>Condições que a administradora exige:</b><ul><li>o imóvel tem de estar em município onde a administradora opera, ou em município diverso com autorização dela</li><li>imóvel construído exige habite-se averbado na matrícula, quando aplicável</li><li>reforma e construção exigem projeto e alvará aprovados, ART/RRT do projeto e da execução, cronograma físico-financeiro, orçamento detalhado e memorial descritivo</li><li>prazo para obra: reforma/ampliação de 1 a 12 meses; construção de 1 a 24 meses (conforme a administradora)</li><li>o terreno da obra tem de ser do consorciado e estar livre de ônus</li></ul></div>
+    </div>
+    <div class="seg">
+      <div class="tp">
+        <div><h3>Bens móveis — Subcategoria I</h3><div class="base">Res. BCB 285/2023, art. 5º, § 2º, I · art. 15, I, 'a'</div></div>
+        <div class="val">Cota de veículo / máquina</div>
+      </div>
+      <div class="bd">
+        <div class="cl"><h4 class="s">Compra</h4><ul><li>veículo automotor — carro, camionete, caminhão, cavalo mecânico</li><li>máquina agrícola — trator, colheitadeira, plantadeira, pulverizador, distribuidor</li><li>máquina e equipamento de capital ou de produção</li><li>equipamento rodoviário, náutico, aeroespacial, agrícola ou industrial</li><li>embarcação</li><li>aeronave</li><li>implemento acoplável, desde que o bem ao qual se acopla fique também em garantia</li><li>PLACAS SOLARES e sistema fotovoltaico — CONFIRMADO: o Sicoob põe placas solares, inversor e equipamentos de geração no MESMO grupo de veículos, motos, caminhões, drones e máquinas agrícolas</li><li>drones e equipamentos de automação avaliados pela administradora</li></ul><div style="margin-top:9px;padding:9px 11px;background:#eef7ec;border-radius:8px;font-size:.83rem;color:#166534"><b>Troca livre dentro do grupo:</b> SIM, e isto é o ponto mais importante para a Gross: dentro da subcategoria I o consorciado NÃO está preso ao bem do contrato. Quem entrou com cota de camionete pode usar a carta para comprar TRATOR ou COLHEITADEIRA. A norma diz 'bem citado no inciso I', não 'o bem do contrato'.</div><div style="margin-top:9px;padding:10px 12px;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;font-size:.82rem;color:#78350f"><b>Placas solares:</b> SIM, mas depende da administradora: pode vir num grupo próprio de energia solar (Santander Consórcio Sustentável, Sicredi Sustentável, Porto Vale) ou dentro do grupo de veículos/máquinas (Sicoob). Conferir o grupo antes.<br><b>Condição:</b> sempre NOVO e com nota fiscal das placas e do inversor<br><b>Garantia:</b> as placas sozinhas NÃO servem de garantia suficiente na maioria das administradoras — exige garantia real adicional (imóvel, máquina ou aval). O Sicoob é explícito: sem garantia adicional, não aceita equipamento; moto elétrica não serve como garantia.</div></div>
+        <div class="cl"><h4 class="n">Não compra</h4><ul><li>imóvel de qualquer tipo — terreno, casa, fazenda</li><li>construção ou reforma</li><li>bem de consumo sem uso produtivo</li></ul></div>
+      </div>
+      <div class="cd"><b>Condições que a administradora exige:</b><ul><li>a administradora costuma limitar a IDADE do bem usado — conferir a tabela antes de prometer</li><li>alienação fiduciária ao Detran quando registrável; sem registro, garantia adicional (ex.: alienação do cavalo mecânico)</li><li>impostos e emolumentos de transferência por conta do consorciado</li></ul></div>
+    </div>
+    <div class="seg">
+      <div class="tp">
+        <div><h3>Bens móveis — Subcategoria II</h3><div class="base">Res. BCB 285/2023, art. 5º, § 2º, II · art. 15, I, 'b'</div></div>
+        <div class="val">Cota de bem móvel novo</div>
+      </div>
+      <div class="bd">
+        <div class="cl"><h4 class="s">Compra</h4><ul><li>bem móvel novo que NÃO seja veículo nem máquina</li><li>conjunto de bens móveis novos</li><li>mobiliário, equipamento de escritório, eletrônicos, ferramentas</li></ul></div>
+        <div class="cl"><h4 class="n">Não compra</h4><ul><li>bem usado — a norma exige NOVO nesta subcategoria</li><li>veículo, máquina ou embarcação (são subcategoria I)</li><li>imóvel</li></ul></div>
+      </div>
+      <div class="cd"><b>Condições que a administradora exige:</b><ul><li>somente NOVO</li><li>cada administradora aceita ou não cada tipo de bem — não é automático</li><li>valor e nota fiscal do fornecedor</li></ul></div>
+    </div>
+    <div class="seg">
+      <div class="tp">
+        <div><h3>Serviço</h3><div class="base">Res. BCB 285/2023, art. 5º, III · art. 15, I, 'e'</div></div>
+        <div class="val">Cota de serviço</div>
+      </div>
+      <div class="bd">
+        <div class="cl"><h4 class="s">Compra</h4><ul><li>serviço de qualquer natureza</li><li>instalação, montagem, mão de obra</li><li>serviço ligado à obra (quando o grupo é de serviço, não de imóvel)</li></ul></div>
+        <div class="cl"><h4 class="n">Não compra</h4><ul><li>bem físico como objeto principal</li></ul></div>
+      </div>
+      <div class="cd"><b>Condições que a administradora exige:</b><ul><li>conferir com a administradora quais serviços aceita</li></ul></div>
+    </div>
+
+  <div class="cx-pergunta">
+    <h3>Me diz o que você quer comprar</h3>
+    <p>Eu digo qual cota serve — e o caminho honesto se não servir.</p>
+    <div id="ops">
+      <button class="op" onclick="testar('imovel')"><b>Imóvel: casa, apartamento</b>
+        <span>construído ou na planta</span></button>
+      <button class="op" onclick="testar('terreno')"><b>Terreno, fazenda, sítio, galpão</b>
+        <span>imóvel rural ou comercial</span></button>
+      <button class="op" onclick="testar('construcao')"><b>Construir ou reformar</b>
+        <span>obra em terreno próprio</span></button>
+      <button class="op" onclick="testar('agricola')"><b>Trator, colheitadeira, plantadeira</b>
+        <span>máquina agrícola</span></button>
+      <button class="op" onclick="testar('veiculo')"><b>Carro, camionete, caminhão</b>
+        <span>veículo automotor</span></button>
+      <button class="op" onclick="testar('solar')"><b>Placas solares</b>
+        <span>sistema fotovoltaico</span></button>
+      <button class="op" onclick="testar('movel')"><b>Outro bem novo</b>
+        <span>mobiliário, equipamento, ferramentas</span></button>
+    </div>
+    <div id="resp"></div>
+  </div>
+
+  <h2 class="sec">As pegadinhas que derrubam a venda depois</h2>
+  <p>Nenhuma destas aparece no anúncio. Todas aparecem na hora da carta.</p>
+  <ul style="background:#fff;border:1px solid var(--borda);border-radius:13px;
+             padding:18px 22px 18px 38px;font-size:.89rem;line-height:1.6">
+    <li style="margin-bottom:7px"><b>Sicoob cláusula 33.8 (a).</b> não se adquire bem comprado após o casamento em regime de comunhão parcial, nem em comunhão universal<br><span style="color:#b0342a">Efeito prático: em cliente casado, conferir o regime de bens ANTES de vender a cota</span></li><li style="margin-bottom:7px"><b>Sicoob cláusula 33.8 (b).</b> pessoa física não pode indicar bem que seja da própria empresa (MEI, ME, EI)<br><span style="color:#b0342a">Efeito prático: produtor que vai comprar no CNPJ da propriedade precisa cota em nome da PJ</span></li><li style="margin-bottom:7px"><b>garantia adicional.</b> máquina, equipamento, placa solar e embarcação exigem garantia real adicional — a alienação do próprio bem não basta<br><span style="color:#b0342a">Efeito prático: sem imóvel, aval ou outra máquina quitada, o crédito não sai</span></li><li style="margin-bottom:7px"><b>validade do bem usado.</b> cada administradora tem tabela de idade máxima para usado<br><span style="color:#b0342a">Efeito prático: máquina velha pode ser recusada na hora da carta — conferir a idade antes</span></li><li style="margin-bottom:7px"><b>município do imóvel.</b> imóvel tem de estar em município onde a administradora opera, ou em outro com autorização<br><span style="color:#b0342a">Efeito prático: fazenda em município sem operação da administradora pode travar</span></li>
+  </ul>
+
+  <div class="aviso ruim">
+    <b>O que nunca se promete:</b> que a cota compra categoria diferente da do
+    contrato · que a contemplação sai em data certa · que a carta vira dinheiro
+    na mão do cliente (o pagamento vai ao fornecedor) · que a transferência de
+    cota é livre (Lei 11.795/2008, art. 13 exige anuência prévia da administradora).
+  </div>
+
+  <div class="card" id="cotar">
+    <h2 style="font-size:1.18rem;margin-bottom:6px">Quero comprar e não sei qual cota</h2>
+    <p style="font-size:.9rem;color:#6b7280;margin-bottom:4px">
+    Me diga o bem e o valor. A Gross volta com a cota certa, o grupo e a parcela.</p>
+    <form onsubmit="enviar(event)">
+      <div class="f f2">
+        <div><label>O que você quer comprar</label>
+          <input id="q_bem" placeholder="Ex.: colheitadeira usada, terreno 20 ha"></div>
+        <div><label>Valor aproximado (R$)</label>
+          <input id="q_val" inputmode="numeric" placeholder="400000"></div>
+      </div>
+      <div class="f f2">
+        <div><label>Seu nome</label><input id="q_nome" placeholder="Nome completo"></div>
+        <div><label>WhatsApp</label><input id="q_fone" inputmode="tel" placeholder="(54) 99999-9999"></div>
+      </div>
+      <button class="fb" type="submit">Quero a cota certa</button>
+      <div id="ok" style="display:none;background:#dcfce7;border:1px solid #86efac;
+           color:#166534;padding:14px;border-radius:10px;font-size:.92rem;
+           font-weight:600;margin-top:14px">
+        Recebido. A Gross responde no WhatsApp com a cota e a parcela.</div>
+    </form>
+  </div>
+
+  <div class="aviso">
+    <b>Base legal:</b> Resolução BCB nº 285, de 19/01/2023, art. 5º (o que pode
+    ser objeto do grupo) e art. 15 (o que o crédito pode comprar), mais o FAQ de
+    Consórcio do Banco Central e a Lei 11.795/2008. O contrato de cada
+    administradora pode ser mais restritivo — nunca mais amplo. Antes de
+    prometer, confere-se o grupo.
+  </div>
+</div>
+
+<footer><div class="wrap">
+  <b>Gross Negócios</b> · Assessoria agrícola, seguros, imóveis e consórcios<br>
+  CNPJ 47.390.872/0001-77 · Chapada/RS · (54) 99297-1084
+</div></footer>
+
+<script>
+var CRM="https://maestro.adapta.one/webhooks/generic/b58fbd780553b4b89037c78e71e9603d2f9b20399c5c5d51fcc7da645d7608a2?secret=e8608a4ceabe54566d591c8daeb06ac4f6c952d5aa84a3ac46962d819f002934", WA="5554992971084";
+var REGRAS={
+  imovel:{ok:true,cota:"Cota de imóvel",
+    txt:"Sim. Cota de imóvel compra casa e apartamento, construído ou na planta."},
+  terreno:{ok:true,cota:"Cota de imóvel",
+    txt:"Sim. Terreno, fazenda, sítio, chácara e galpão entram na cota de imóvel. "+
+        "Atenção: o imóvel tem de estar em município onde a administradora opera, "+
+        "ou em outro com autorização dela."},
+  construcao:{ok:true,cota:"Cota de imóvel",
+    txt:"Sim. Construção, reforma e ampliação usam a cota de imóvel. Exige projeto "+
+        "e alvará aprovados, ART/RRT, cronograma, orçamento e memorial descritivo. "+
+        "O terreno tem de ser seu e estar sem ônus."},
+  agricola:{ok:true,cota:"Cota de veículo / máquina (subcategoria I)",
+    txt:"Sim. Trator, colheitadeira, plantadeira, pulverizador e implemento entram "+
+        "na cota de veículo. Como o bem usado tem tabela de idade máxima, confere "+
+        "o ano da máquina antes. E aqui vale o melhor: dentro desta subcategoria "+
+        "a cota de camionete também compra trator."},
+  veiculo:{ok:true,cota:"Cota de veículo (subcategoria I)",
+    txt:"Sim. Carro, camionete, caminhão, cavalo mecânico, embarcação e aeronave. "+
+        "Este é o grupo mais comum e o de maior oferta."},
+  solar:{ok:true,cota:"Cota de veículo (subcategoria I) ou grupo de energia solar",
+    txt:"Sim, com uma condição: as placas têm de ser NOVAS e com nota fiscal do "+
+        "painel e do inversor. Na maioria das administradoras as placas sozinhas "+
+        "não servem de garantia — exige garantia real adicional (imóvel, máquina "+
+        "ou aval). O sistema tem de ser instalado em imóvel próprio."},
+  movel:{ok:true,cota:"Cota de bem móvel novo (subcategoria II)",
+    txt:"Sim, se for NOVO e não for veículo nem máquina. Mobiliário, equipamento "+
+        "de escritório, ferramentas. Grupo menos comum — conferir disponibilidade."}
+};
+function testar(k){
+  var r=REGRAS[k], el=document.getElementById('resp');
+  el.style.display='block';
+  el.className=r.ok?'ok':'no';
+  el.innerHTML='<b>Cota certa: '+r.cota+'</b><br>'+r.txt;
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function soDig(s){return (s||'').replace(/\D/g,'');}
+function enviar(ev){
+  ev.preventDefault();
+  var nome=document.getElementById('q_nome').value.trim(),
+      fone=soDig(document.getElementById('q_fone').value),
+      bem=document.getElementById('q_bem').value.trim();
+  if(nome.length<3){alert('Digite seu nome.');return;}
+  if(fone.length<10){alert('Digite um WhatsApp com DDD.');return;}
+  if(bem.length<3){alert('Diga o que quer comprar.');return;}
+  var lead={assunto:'consorcio_maquinas',titulo:'Qual cota compra — '+bem,
+    nome:nome,fone:document.getElementById('q_fone').value,
+    valor:soDig(document.getElementById('q_val').value),
+    obs:'Quer comprar: '+bem,pagina:'cota-compra',
+    utm_source:'portal',utm_medium:'pagina_segmentos',utm_campaign:'qual_cota'};
+  try{fetch(CRM,{method:'POST',mode:'no-cors',
+    headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)});}catch(e){}
+  document.getElementById('ok').style.display='block';
+}
+</script>
+</body></html>
