@@ -1,0 +1,22 @@
+[build]
+  publish = "."
+
+# HTTPS é automatico. Forca http -> https sem quebrar as rotas.
+[[redirects]]
+  from = "http://grossnegocios.com.br/*"
+  to = "https://grossnegocios.com.br/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.grossnegocios.com.br/*"
+  to = "https://grossnegocios.com.br/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

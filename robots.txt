@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /editor.html
+Disallow: /painel.html
+Disallow: /acessos-equipe.html
+
+Sitemap: https://grossnegocios.com.br/sitemap.xml

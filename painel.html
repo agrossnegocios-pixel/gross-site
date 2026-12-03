@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Painel do portal — Gross Negócios</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-suave:#e9f5e5;--claro:#f7fbf6;
+--borda:#e4ece2;--grafite:#121212;--cinza:#6b7280;--alerta:#b0342a;--ouro:#b8860b}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+color:var(--grafite);background:var(--claro);line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:#fff;border-bottom:1px solid var(--borda);padding:16px 0;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nav h1{font-size:1.05rem;letter-spacing:-.3px}
+.nav .sub{font-size:.78rem;color:var(--cinza)}
+.nav a{margin-left:auto;font-size:.82rem;color:var(--verde);text-decoration:none;font-weight:600}
+.hero{background:linear-gradient(150deg,var(--verde-esc),var(--verde));color:#fff;padding:30px 0}
+.hero h2{font-size:1.5rem;margin-bottom:6px}
+.hero p{opacity:.9;font-size:.9rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:22px}
+.kpi{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:1.55rem;line-height:1.2}
+.kpi span{font-size:.72rem;text-transform:uppercase;letter-spacing:.7px;opacity:.85}
+section{padding:26px 0}
+h3{font-size:1.05rem;margin-bottom:4px}
+.hint{font-size:.8rem;color:var(--cinza);margin-bottom:14px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:13px;padding:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.etapas{display:flex;flex-wrap:wrap;gap:8px}
+.etapa{background:var(--claro);border:1px solid var(--borda);border-radius:9px;
+padding:9px 13px;font-size:.82rem;display:flex;gap:8px;align-items:center}
+.etapa b{font-size:1.05rem;color:var(--verde-esc)}
+.etapa.ganho{background:var(--verde-suave);border-color:#bfe0b6}
+.etapa.perdido{background:#fdeceb;border-color:#f5c9c6}
+.etapa.perdido b{color:var(--alerta)}
+.linha-bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:.84rem}
+.linha-bar .rot{width:46%;flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.linha-bar .bar{flex:1;height:9px;background:var(--claro);border-radius:5px;overflow:hidden}
+.linha-bar .bar i{display:block;height:100%;background:var(--verde);border-radius:5px}
+.linha-bar b{width:28px;text-align:right;font-size:.84rem;color:var(--verde-esc)}
+.dias{display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:6px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.col i{width:100%;background:linear-gradient(180deg,var(--verde),#6EBA57);border-radius:4px 4px 0 0;min-height:6px}
+.col span{font-size:.6rem;color:var(--cinza);margin-top:4px}
+.col b{font-size:.68rem;color:var(--verde-esc)}
+.dinheiro{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.din{background:var(--claro);border-radius:9px;padding:12px 14px}
+.din b{display:block;font-size:1.15rem;color:var(--verde-esc)}
+.din span{font-size:.72rem;color:var(--cinza);text-transform:uppercase;letter-spacing:.5px}
+.aviso{background:#fff8e6;border:1px solid #f0d99b;border-radius:9px;padding:13px 16px;
+font-size:.83rem;margin-top:14px}
+.aviso b{color:#7a5b00}
+.nota{background:#eef4fb;border:1px solid #cfe0f3;border-radius:9px;padding:13px 16px;
+font-size:.82rem;margin-top:14px}
+footer{padding:26px 0;font-size:.78rem;color:var(--cinza);text-align:center;
+border-top:1px solid var(--borda);margin-top:20px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}
+.linha-bar .rot{width:52%}}
+</style></head><body>
+
+<header><div class="nav wrap">
+<div><h1>Painel do portal</h1>
+<div class="sub">Gross Negócios · atualizado em 02/12/2026 às 21:08</div></div>
+<a href="index.html">← Voltar ao site</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<h2>Movimento do portal</h2>
+<p>O que entrou de contato, em que pé está e quanto tem de honorário no caminho.</p>
+<div class="kpis">
+<div class="kpi"><b>33</b><span>leads no total</span></div>
+<div class="kpi"><b>26</b><span>neste mês</span></div>
+<div class="kpi"><b>31</b><span>em aberto</span></div>
+<div class="kpi"><b>3%</b><span>viraram negócio</span></div>
+</div>
+</div></div>
+
+<section><div class="wrap">
+<h3>Onde cada um está</h3>
+<p class="hint">Do primeiro contato ao fechamento.</p>
+<div class="card"><div class="etapas"><div class="etapa"><span>Novo</span><b>27</b></div><div class="etapa"><span>Contatado</span><b>1</b></div><div class="etapa"><span>Qualificado</span><b>1</b></div><div class="etapa"><span>Proposta</span><b>1</b></div><div class="etapa"><span>Negociação</span><b>1</b></div><div class="etapa ganho"><span>Ganho</span><b>1</b></div><div class="etapa perdido"><span>Perdido</span><b>1</b></div></div></div>
+
+</div></section>
+
+<section><div class="wrap">
+<div class="grid2">
+<div class="card"><h3>Por responsável</h3>
+<p class="hint">Quem está com o lead na mão.</p><div class="linha-bar"><span class="rot">Emily</span><span class="bar"><i class="verde" style="width:100%"></i></span><b>15</b></div><div class="linha-bar"><span class="rot">Angela</span><span class="bar"><i class="verde" style="width:47%"></i></span><b>7</b></div><div class="linha-bar"><span class="rot">Maico</span><span class="bar"><i class="verde" style="width:47%"></i></span><b>7</b></div><div class="linha-bar"><span class="rot">Samira</span><span class="bar"><i class="verde" style="width:27%"></i></span><b>4</b></div></div>
+<div class="card"><h3>Por assunto</h3>
+<p class="hint">O que o cliente procurou.</p><div class="linha-bar"><span class="rot">Seguro de carro e camionete</span><span class="bar"><i class="verde" style="width:100%"></i></span><b>4</b></div><div class="linha-bar"><span class="rot">Seguro de lavoura</span><span class="bar"><i class="verde" style="width:100%"></i></span><b>4</b></div><div class="linha-bar"><span class="rot">Seguro de galpão</span><span class="bar"><i class="verde" style="width:75%"></i></span><b>3</b></div><div class="linha-bar"><span class="rot">Custeio de soja</span><span class="bar"><i class="verde" style="width:50%"></i></span><b>2</b></div><div class="linha-bar"><span class="rot">Assessoria de lavoura</span><span class="bar"><i class="verde" style="width:50%"></i></span><b>2</b></div><div class="linha-bar"><span class="rot">Seguro de casa</span><span class="bar"><i class="verde" style="width:50%"></i></span><b>2</b></div><div class="linha-bar"><span class="rot">Imóvel para comprar</span><span class="bar"><i class="verde" style="width:50%"></i></span><b>2</b></div><div class="linha-bar"><span class="rot">Consórcio de imóvel</span><span class="bar"><i class="verde" style="width:25%"></i></span><b>1</b></div><div class="linha-bar"><span class="rot">Consórcio de máquina</span><span class="bar"><i class="verde" style="width:25%"></i></span><b>1</b></div><div class="linha-bar"><span class="rot">Custeio de milho</span><span class="bar"><i class="verde" style="width:25%"></i></span><b>1</b></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h3>Contatos por dia</h3>
+<p class="hint">Últimos dias com movimento.</p>
+<div class="card"><div class="dias"><div class="col"><i style="height:6%"></i><span>20/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>22/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>25/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>26/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>28/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>29/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>30/11</span><b>1</b></div><div class="col"><i style="height:6%"></i><span>01/12</span><b>1</b></div><div class="col"><i style="height:100%"></i><span>02/12</span><b>25</b></div></div></div>
+</div></section>
+
+<section><div class="wrap">
+<h3>Honorários</h3>
+<p class="hint">Consultoria cobrada à parte do produto do banco.</p>
+<div class="card"><div class="dinheiro">
+<div class="din"><b>R$ 2.850,00</b><span>previsto</span></div>
+<div class="din"><b>R$ 0,00</b><span>faturado</span></div>
+<div class="din"><b>R$ 0,00</b><span>recebido</span></div>
+<div class="din"><b>R$ 3.630.000,00</b><span>volume pedido</span></div>
+</div></div>
+<div class="nota"><b>Sobre o volume:</b> é a soma do valor que o cliente pediu
+(de crédito, consórcio ou imóvel). Não é dinheiro da Gross — é o tamanho das
+operações que passaram pelo portal.</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="aviso"><b>Este painel é público.</b> Ele mostra o movimento, nunca o
+dado do cliente: nome, telefone e observação ficam fora, e o painel está marcado
+para não aparecer no Google. O detalhe completo fica no painel local, que roda no
+seu computador com login.</div>
+</div></section>
+
+<footer>Gross Negócios · Chapada e Carazinho/RS · agrossnegocios@gmail.com</footer>
+
+</body></html>

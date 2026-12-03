@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Peça sua cotação — Gross Negócios</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#f4f6f4;
+     color:#1a1a1a;line-height:1.5;padding:0 0 40px}
+.topo{background:linear-gradient(135deg,#2d6b28,#3d8b37);color:#fff;
+      padding:22px 18px 26px;border-radius:0 0 18px 18px}
+.topo h1{font-size:20px;font-weight:700;letter-spacing:-.3px}
+.topo p{font-size:13px;opacity:.92;margin-top:4px}
+.envelope{max-width:640px;margin:-14px auto 0;padding:0 14px}
+.cartao{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+h2{font-size:15px;font-weight:700;margin:0 0 12px;color:#2d6b28}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:9px}
+.opt{border:2px solid #e2e8e2;border-radius:11px;padding:12px 10px;cursor:pointer;
+     text-align:center;transition:.15s;background:#fff}
+.opt:hover{border-color:#8fc78a;background:#f6faf5}
+.opt.on{border-color:#3d8b37;background:#eef6ec}
+.opt .ic{font-size:22px;display:block;margin-bottom:4px}
+.opt .nm{font-size:12.5px;font-weight:600;line-height:1.25}
+.opt .ds{font-size:10.5px;color:#7a8a7a;margin-top:2px;line-height:1.2}
+.campo{margin-bottom:14px}
+label{display:block;font-size:12.5px;font-weight:600;color:#445544;margin-bottom:5px}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid #dde4dd;
+    border-radius:9px;font-size:15px;font-family:inherit;background:#fff;color:#1a1a1a}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#3d8b37;
+    box-shadow:0 0 0 3px rgba(61,139,55,.12)}
+input::placeholder{color:#a8b5a8}
+button{width:100%;padding:15px;border:0;border-radius:11px;font-size:15.5px;
+    font-weight:700;font-family:inherit;cursor:pointer;transition:.15s}
+.principal{background:#3d8b37;color:#fff;margin-top:6px}
+.principal:hover{background:#2d6b28}
+.principal:disabled{background:#b8c8b8;cursor:not-allowed}
+.voltar{background:none;color:#6a7a6a;font-weight:600;font-size:13.5px;padding:10px;margin-top:4px}
+.voltar:hover{color:#2d6b28}
+.obrig{color:#c0392b;font-size:11px}
+.nota{font-size:11.5px;color:#7a8a7a;margin-top:10px;text-align:center;line-height:1.5}
+.erro{background:#fdecea;color:#a51c1c;padding:10px 12px;border-radius:8px;
+      font-size:13px;margin-bottom:12px;display:none}
+.erro.on{display:block}
+.sucesso{text-align:center;padding:14px 4px}
+.sucesso .ico{font-size:46px;margin-bottom:10px}
+.sucesso h2{font-size:19px;margin-bottom:8px}
+.sucesso p{font-size:14px;color:#556;margin-bottom:6px}
+.zap{display:inline-block;background:#25d366;color:#fff;text-decoration:none;
+     padding:14px 26px;border-radius:11px;font-weight:700;font-size:15px;margin-top:16px}
+.rodape{text-align:center;font-size:11px;color:#9aa89a;margin-top:22px;line-height:1.6}
+.rodape b{color:#6a7a6a}
+.contato{border-top:1px solid #eef2ee;margin-top:18px;padding-top:16px}
+.lgpd{background:#f7f9f7;border:1px solid #e4eae4;border-radius:10px;
+      padding:13px 14px;margin:16px 0 4px}
+.lgpd .linha{display:flex;gap:10px;align-items:flex-start;margin-bottom:11px}
+.lgpd .linha:last-child{margin-bottom:0}
+.lgpd input[type=checkbox]{width:19px;height:19px;min-width:19px;margin-top:2px;
+      accent-color:#3d8b37;cursor:pointer}
+.lgpd label{font-size:12.5px;font-weight:400;color:#3a4a3a;margin:0;line-height:1.5;cursor:pointer}
+.lgpd a{color:#2d6b28;font-weight:600}
+.finalidade{font-size:12px;color:#6a7a6a;margin:12px 0 2px;line-height:1.55;
+      text-align:center}
+.finalidade a{color:#2d6b28;font-weight:600}
+@media(max-width:400px){.grade{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>Peça sua cotação</h1>
+  <p>Responda aqui e a gente já te chama com o número na mão.</p>
+</div>
+
+<div class="envelope">
+  <div class="cartao">
+
+    <div id="passo1">
+      <h2>O que você precisa?</h2>
+      <div class="grade" id="grade"><div class="opt" data-assunto="seguro_lavoura" data-nome="Seguro agrícola"><span class="ic">🌱</span><span class="nm">Seguro agrícola</span><span class="ds">Lavoura, granizo, seca, geada</span></div>
+<div class="opt" data-assunto="seguro_galpao" data-nome="Seguro de galpão"><span class="ic">🏭</span><span class="nm">Seguro de galpão</span><span class="ds">Estrutura, silo, armazém, máquinas</span></div>
+<div class="opt" data-assunto="seguro_casa" data-nome="Seguro de casa"><span class="ic">🏠</span><span class="nm">Seguro de casa</span><span class="ds">Casa na colônia ou na cidade</span></div>
+<div class="opt" data-assunto="seguro_auto" data-nome="Seguro de carro"><span class="ic">🚗</span><span class="nm">Seguro de carro</span><span class="ds">Carro, camionete, caminhão</span></div>
+<div class="opt" data-assunto="custeio_soja" data-nome="Custeio agrícola"><span class="ic">🌾</span><span class="nm">Custeio agrícola</span><span class="ds">Crédito para a safra</span></div>
+<div class="opt" data-assunto="pronaf" data-nome="Pronaf"><span class="ic">🚜</span><span class="nm">Pronaf</span><span class="ds">Agricultura familiar, juro mais baixo</span></div>
+<div class="opt" data-assunto="investimento" data-nome="Investimento"><span class="ic">🔧</span><span class="nm">Investimento</span><span class="ds">Máquina, estrutura, irrigação</span></div>
+<div class="opt" data-assunto="consorcio_maquina" data-nome="Consórcio"><span class="ic">🤝</span><span class="nm">Consórcio</span><span class="ds">Imóvel, terra, máquina, construção</span></div>
+<div class="opt" data-assunto="imovel_comprar" data-nome="Imóvel"><span class="ic">🏡</span><span class="nm">Imóvel</span><span class="ds">Comprar, vender ou alugar</span></div>
+<div class="opt" data-assunto="assessoria_lavoura" data-nome="Assessoria agronômica"><span class="ic">🌿</span><span class="nm">Assessoria agronômica</span><span class="ds">Acompanhamento de lavoura e solo</span></div></div>
+    </div>
+
+    <div id="passo2" style="display:none">
+      <h2 id="titulo2"></h2>
+      <div class="erro" id="erro"></div>
+      <form id="form" autocomplete="on">
+        <div id="perguntas"></div>
+
+        <div class="contato">
+          <div class="campo">
+            <label>Seu nome <span class="obrig">*</span></label>
+            <input id="nome" name="nome" placeholder="Como te chamamos" required>
+          </div>
+          <div class="campo">
+            <label>WhatsApp <span class="obrig">*</span></label>
+            <input id="fone" name="fone" inputmode="tel"
+                   placeholder="(54) 9 9999-9999" required>
+          </div>
+          <div class="campo">
+            <label>Cidade</label>
+            <input id="municipio" name="municipio" placeholder="Chapada, Carazinho...">
+          </div>
+        </div>
+
+        <div class="lgpd">
+          <div class="linha">
+            <input type="checkbox" id="okAvaliacao">
+            <label for="okAvaliacao">
+              Autorizo a Gross Negócios a usar meus dados para responder esta
+              cotação e entrar em contato comigo. <span class="obrig">*</span>
+            </label>
+          </div>
+          <div class="linha">
+            <input type="checkbox" id="okOfertas">
+            <label for="okOfertas">
+              Quero também receber ofertas de outros produtos (seguro, crédito,
+              consórcio). Posso cancelar quando quiser. <i>(opcional)</i>
+            </label>
+          </div>
+        </div>
+
+        <p class="finalidade">
+          Usamos seus dados para responder o que você pediu. Nada é vendido.
+          Leia a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.
+        </p>
+
+        <button type="submit" class="principal" id="enviar">Pedir minha cotação</button>
+        <button type="button" class="voltar" id="voltar">← Escolher outro produto</button>
+      </form>
+    </div>
+
+    <div id="passo3" style="display:none">
+      <div class="sucesso">
+        <div class="ico">✅</div>
+        <h2>Recebido, <span id="nomeOk"></span>!</h2>
+        <p>Já está com a gente. Chamo você no WhatsApp com os valores.</p>
+        <p style="font-size:12.5px;color:#889">Se quiser adiantar, é só abrir a conversa:</p>
+        <a class="zap" id="linkZap" href="#">Abrir o WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="rodape">
+    <b>Gross Negócios</b> — Chapada e Carazinho, RS<br>
+    Seguros · Crédito rural · Consórcio · Imóveis<br>
+    Cotação sem compromisso. Seus dados não vão para terceiros.
+  </div>
+</div>
+
+<script>
+var PRODUTOS = [{"assunto": "seguro_lavoura", "nome": "Seguro agrícola", "perguntas": [{"id": "cultura", "l": "Qual a cultura?", "t": "select", "op": ["Soja", "Milho", "Trigo", "Aveia", "Feijão", "Outra"]}, {"id": "hectares", "l": "Quantos hectares?", "t": "number", "ph": "Ex.: 200"}, {"id": "valor", "l": "Valor a segurar (R$)", "t": "number", "ph": "Quanto vale a lavoura"}, {"id": "obs", "l": "Já tem seguro hoje?", "t": "select", "op": ["Não tenho", "Tenho, quero comparar", "Tenho, está vencendo"]}]}, {"assunto": "seguro_galpao", "nome": "Seguro de galpão", "perguntas": [{"id": "valor", "l": "Valor do galpão (R$)", "t": "number", "ph": "Quanto custaria para reconstruir"}, {"id": "obs", "l": "O que guarda lá?", "t": "select", "op": ["Grãos", "Máquinas", "Insumos", "Misto"]}]}, {"assunto": "seguro_casa", "nome": "Seguro de casa", "perguntas": [{"id": "valor", "l": "Valor da casa (R$)", "t": "number", "ph": "Quanto custaria para reconstruir"}, {"id": "obs", "l": "A casa é:", "t": "select", "op": ["Na colônia", "Na cidade", "Alugada"]}]}, {"assunto": "seguro_auto", "nome": "Seguro de carro", "perguntas": [{"id": "obs", "l": "Qual o veículo?", "t": "text", "ph": "Marca, modelo e ano"}, {"id": "valor", "l": "Valor do veículo (R$)", "t": "number", "ph": "Valor de mercado"}]}, {"assunto": "custeio_soja", "nome": "Custeio agrícola", "perguntas": [{"id": "cultura", "l": "Cultura", "t": "select", "op": ["Soja", "Milho", "Trigo", "Feijão", "Outra"]}, {"id": "hectares", "l": "Área plantada (ha)", "t": "number", "ph": "Ex.: 200"}, {"id": "valor", "l": "Quanto precisa (R$)", "t": "number", "ph": "Valor aproximado"}, {"id": "projeto", "l": "Já tem projeto feito?", "t": "select", "op": ["Não", "Sim, do banco", "Sim, com a Gross"]}]}, {"assunto": "pronaf", "nome": "Pronaf", "perguntas": [{"id": "cultura", "l": "O que produz?", "t": "text", "ph": "Ex.: leite, soja, hortaliças"}, {"id": "hectares", "l": "Área da propriedade (ha)", "t": "number", "ph": "Ex.: 18"}, {"id": "valor", "l": "Quanto precisa (R$)", "t": "number", "ph": "Valor aproximado"}, {"id": "obs", "l": "Já tem DAP/CAF ativa?", "t": "select", "op": ["Sim", "Não", "Não sei"]}]}, {"assunto": "investimento", "nome": "Investimento", "perguntas": [{"id": "obs", "l": "O que vai comprar?", "t": "text", "ph": "Ex.: trator, silo, pivô"}, {"id": "valor", "l": "Valor (R$)", "t": "number", "ph": "Valor do bem"}]}, {"assunto": "consorcio_maquina", "nome": "Consórcio", "perguntas": [{"id": "obs", "l": "Consórcio de quê?", "t": "select", "op": ["Máquina", "Imóvel", "Terra", "Construção", "Auto"]}, {"id": "valor", "l": "Valor da cota (R$)", "t": "number", "ph": "Valor que pretende"}, {"id": "projeto", "l": "Quanto por mês caberia?", "t": "number", "ph": "Parcela que cabe no orçamento"}]}, {"assunto": "imovel_comprar", "nome": "Imóvel", "perguntas": [{"id": "obs", "l": "O que procura?", "t": "select", "op": ["Comprar", "Vender", "Alugar"]}, {"id": "valor", "l": "Valor (R$)", "t": "number", "ph": "Valor aproximado"}]}, {"assunto": "assessoria_lavoura", "nome": "Assessoria agronômica", "perguntas": [{"id": "cultura", "l": "Cultura", "t": "text", "ph": "Ex.: soja e milho"}, {"id": "hectares", "l": "Área (ha)", "t": "number", "ph": "Ex.: 200"}, {"id": "obs", "l": "O que precisa?", "t": "select", "op": ["Análise de solo", "Acompanhamento", "Planejamento"]}]}];
+var CRM = "https://maestro.adapta.one/webhooks/generic/b58fbd780553b4b89037c78e71e9603d2f9b20399c5c5d51fcc7da645d7608a2?secret=e8608a4ceabe54566d591c8daeb06ac4f6c952d5aa84a3ac46962d819f002934";
+var ZAP = "5554992971084";
+
+var escolhido = null;
+var respostas = {};
+
+function $(id){ return document.getElementById(id); }
+
+// ── passo 1: escolher produto ──
+document.querySelectorAll('.opt').forEach(function(el){
+  el.addEventListener('click', function(){
+    document.querySelectorAll('.opt').forEach(function(o){ o.classList.remove('on'); });
+    el.classList.add('on');
+    escolhido = { assunto: el.dataset.assunto, nome: el.dataset.nome };
+    abrirForm(escolhido.assunto, escolhido.nome);
+  });
+});
+
+function abrirForm(assunto, nome){
+  var p = PRODUTOS.find(function(x){ return x.assunto === assunto; });
+  if(!p) return;
+  $('titulo2').textContent = nome;
+  var alvo = $('perguntas');
+  alvo.innerHTML = '';
+  respostas = {};
+
+  p.perguntas.forEach(function(q){
+    var div = document.createElement('div');
+    div.className = 'campo';
+    var lab = document.createElement('label');
+    lab.textContent = q.l;
+    div.appendChild(lab);
+
+    var el;
+    if(q.t === 'select'){
+      el = document.createElement('select');
+      var vazio = document.createElement('option');
+      vazio.value = ''; vazio.textContent = 'Escolha...';
+      el.appendChild(vazio);
+      q.op.forEach(function(o){
+        var op = document.createElement('option');
+        op.value = o; op.textContent = o;
+        el.appendChild(op);
+      });
+    } else if(q.t === 'number'){
+      el = document.createElement('input');
+      el.type = 'number'; el.inputMode = 'numeric';
+      if(q.ph) el.placeholder = q.ph;
+    } else {
+      el = document.createElement('input');
+      el.type = 'text';
+      if(q.ph) el.placeholder = q.ph;
+    }
+    el.id = 'q_' + q.id;
+    el.dataset.campo = q.id;
+    alvo.appendChild(div);
+    div.appendChild(el);
+  });
+
+  $('passo1').style.display = 'none';
+  $('passo2').style.display = 'block';
+  $('erro').classList.remove('on');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+$('voltar').addEventListener('click', function(){
+  $('passo2').style.display = 'none';
+  $('passo1').style.display = 'block';
+  escolhido = null;
+  document.querySelectorAll('.opt').forEach(function(o){ o.classList.remove('on'); });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+function mascaraTelefone(v){
+  v = v.replace(/\D/g, '').slice(0, 11);
+  if(v.length <= 2) return v;
+  if(v.length <= 6) return '(' + v.slice(0,2) + ') ' + v.slice(2);
+  if(v.length <= 10) return '(' + v.slice(0,2) + ') ' + v.slice(2,6) + '-' + v.slice(6);
+  return '(' + v.slice(0,2) + ') ' + v.slice(2,7) + '-' + v.slice(7);
+}
+$('fone').addEventListener('input', function(e){
+  e.target.value = mascaraTelefone(e.target.value);
+});
+
+$('form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var erro = $('erro');
+  erro.classList.remove('on');
+
+  var nome = $('nome').value.trim();
+  var fone = $('fone').value.replace(/\D/g, '');
+  var cidade = $('municipio').value.trim();
+
+  if(nome.length < 3){
+    erro.textContent = 'Preciso do seu nome para te responder.';
+    erro.classList.add('on'); $('nome').focus(); return;
+  }
+  if(fone.length < 10){
+    erro.textContent = 'O WhatsApp parece incompleto.';
+    erro.classList.add('on'); $('fone').focus(); return;
+  }
+  // LGPD: consentimento obrigatório precisa ser marcado de propósito.
+  // O de ofertas é opcional e não pode bloquear o atendimento.
+  if(!$('okAvaliacao').checked){
+    erro.textContent = 'Para eu te responder, preciso da tua autorização ali em baixo.';
+    erro.classList.add('on');
+    $('okAvaliacao').focus(); return;
+  }
+
+  // junta as respostas do questionário
+  var partes = [];
+  var dados = {};
+  document.querySelectorAll('#perguntas input, #perguntas select').forEach(function(el){
+    var c = el.dataset.campo, v = el.value.trim();
+    if(v){
+      var rot = el.previousElementSibling.textContent.replace(/\s*\?\s*$/, '');
+      partes.push(rot + ': ' + v);
+      dados[c] = v;
+    }
+  });
+
+  // prova de consentimento (LGPD art. 8º, §1º — o ônus da prova é da empresa)
+  var quando = new Date().toLocaleString('pt-BR');
+  var ofertas = $('okOfertas').checked ? 'sim' : 'nao';
+  var consent = 'LGPD: autorizou em ' + quando +
+                ' | ofertas=' + ofertas + ' | politica v1.0';
+
+  var lead = {
+    assunto: escolhido.assunto,
+    nome: nome,
+    fone: fone,
+    municipio: cidade,
+    obs: (partes.length ? partes.join(' | ') + ' || ' : '') + consent,
+    pagina: 'questionario'
+  };
+  // campos que o CRM já usa
+  if(dados.valor) lead.valor = dados.valor;
+  if(dados.hectares) lead.hectares = dados.hectares;
+  if(dados.cultura) lead.cultura = dados.cultura;
+
+  $('enviar').disabled = true;
+  $('enviar').textContent = 'Enviando...';
+
+  // manda para o CRM (no-cors: não espera resposta)
+  fetch(CRM, {
+    method: 'POST',
+    mode: 'no-cors',
+    headers: { 'Content-Type': 'text/plain' },
+    body: JSON.stringify(lead)
+  }).catch(function(){}).finally(function(){
+    concluir(nome, partes, dados);
+  });
+});
+
+function concluir(nome, partes, dados){
+  // guarda para o caso de ele reabrir
+  try {
+    localStorage.setItem('gross_ultimo_pedido',
+      JSON.stringify({ nome: nome, quando: new Date().toISOString() }));
+  } catch(e){}
+
+  $('nomeOk').textContent = nome.split(' ')[0];
+  $('passo2').style.display = 'none';
+  $('passo3').style.display = 'block';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // mensagem já pronta para o WhatsApp
+  var linhas = ['Ola! Acabei de pedir uma cotacao pelo site.', '',
+                'Nome: ' + nome,
+                'Produto: ' + escolhido.nome];
+  if($('municipio').value.trim())
+    linhas.push('Cidade: ' + $('municipio').value.trim());
+  if(partes.length) linhas.push('', partes.join('\n'));
+
+  var txt = encodeURIComponent(linhas.join('\n'));
+  $('linkZap').href = 'https://wa.me/' + ZAP + '?text=' + txt;
+}
+</script>
+</body>
+</html>
