@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lojas parceiras da Gross Negócios</title><style>
+<title>Lojas parceiras da Gross Negócios no RS</title><style>
 :root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-claro:#6EBA57;--verde-suave:#e9f5e5;
 --grafite:#121212;--cinza:#6b7280;--cinza-claro:#9ca3af;--claro:#f7fbf6;--borda:#e4ece2;
 --branco:#fff;--alerta:#b0342a;--sombra:0 2px 10px rgba(43,99,39,.07);
@@ -77,7 +77,7 @@ justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.75rem;color:#8b
   <link rel="canonical" href="https://agrossnegocios-pixel.github.io/gross-site/lojas.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gross Negócios">
-  <meta property="og:title" content="Lojas parceiras da Gross Negócios">
+  <meta property="og:title" content="Lojas parceiras da Gross Negócios no RS">
   <meta property="og:description" content="Máquinas, implementos e insumos das lojas parceiras em Chapada e região norte do RS.">
   <meta property="og:url" content="https://agrossnegocios-pixel.github.io/gross-site/lojas.html">
   <meta property="og:locale" content="pt_BR">
@@ -168,7 +168,7 @@ var lead={assunto:'marketplace_loja',nome:nome,fone:document.getElementById('l_f
 municipio:document.getElementById('l_cid').value,obs:'CNPJ '+doc+' | Ramo: '+document.getElementById('l_tipo').value+
 ' | '+document.getElementById('l_desc').value,pagina:'lojas/cadastro',utm_source:'site'};
 try{fetch(CRM,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)});}catch(e){}
-document.body.innerHTML='<div class="wrap" style="padding:70px 24px;text-align:center"><h1 style="font-size:1.6rem;margin-bottom:12px">Cadastro enviado</h1>'+
+document.body.innerHTML='<div class="wrap" style="padding:70px 24px;text-align:center"><div style="font-size:1.6rem;font-weight:800;margin-bottom:12px">Cadastro enviado</div>'+
 '<p style="color:#6b7280;margin-bottom:20px">Agora mande o cart\u00e3o CNPJ e uma foto da loja no WhatsApp para a equipe conferir.</p>'+
 '<a class="btn" target="_blank" rel="noopener" href="'+waLink('Ol\u00e1! Cadastrei a loja '+nome+' no portal da Gross. Vou enviar o cart\u00e3o CNPJ.')+'">Enviar no WhatsApp</a></div>';
 }
