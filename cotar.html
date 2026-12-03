@@ -146,9 +146,21 @@ o que você quer proteger.</p>
 
   <button class="bt" type="submit">Quero minha cotação</button>
   <button class="voltar" type="button" onclick="ir(3)">voltar</button>
-  <p class="mi">Ao enviar você concorda com o uso dos dados só para este
-  atendimento, conforme a <a href="privacidade.html">política de privacidade</a>.
-  Não vendemos seus dados e não fazemos ligação de robô.</p>
+  <p class="mi">
+    Ao enviar, você autoriza a Gross Negócios a usar seus dados para
+    <b>fazer esta cotação</b> e, se precisar, a pedi-la a uma
+    <b>corretora parceira</b> (Carresul) ou a uma <b>seguradora</b> — sempre
+    em seu nome. É só para isso. Não vendemos seus dados, não cedemos sua
+    lista e não fazemos ligação de robô. Pode pedir para apagar a qualquer
+    momento em <a href="privacidade.html">privacidade</a>.
+  </p>
+  <p class="mi" style="margin-top:6px">
+    <input type="checkbox" id="consent" checked style="width:auto;margin-right:7px;
+      vertical-align:middle;accent-color:#3d8b37">
+    <label for="consent" style="display:inline;text-transform:none;letter-spacing:0;
+      font-size:.72rem;font-weight:400;color:#8a928a">Quero receber ofertas da Gross
+      (pode desmarcar, não muda nada na sua cotação)</label>
+  </p>
 </div>
 
 </form>
@@ -235,7 +247,9 @@ function enviar(ev){
     assunto: R.assunto || 'cotacao_rapida',
     nome: nome, fone: fone, municipio: mun,
     obs: detalhe,
-    consentimento: 'cotacao='+new Date().toISOString()+'; ofertas=nao; versao=1.0; canal=cotacao-rapida',
+    consentimento: 'cotacao='+new Date().toISOString()
+      +'; ofertas='+ (document.getElementById('consent').checked?'sim':'nao')
+      +'; partilha_corretora=sim; versao=1.1; canal=cotacao-rapida',
     pagina: 'gross-negocios-cotar'
   };
   try{fetch(CRM,{method:'POST',mode:'no-cors',
