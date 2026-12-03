@@ -4,4 +4,4 @@ Disallow: /editor.html
 Disallow: /painel.html
 Disallow: /acessos-equipe.html
 
-Sitemap: https://grossnegocios.com.br/sitemap.xml
+Sitemap: https://agrossnegocios-pixel.github.io/gross-site/sitemap.xml
