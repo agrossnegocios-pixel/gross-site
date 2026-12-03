@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Como você quer pagar? | Rodrimaq</title>
+<style>
+:root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-claro:#6EBA57;--claro:#f7fbf6;
+--grafite:#121212;--cinza:#6b7280;--borda:#e4ece2;--sombra:0 2px 12px rgba(43,99,39,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+background:var(--claro);color:var(--grafite);line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--borda);padding:13px 0}
+.hd{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.hd .lg{display:flex;align-items:center;gap:12px}
+.hd img{height:44px;width:auto}
+.hd .ini{width:44px;height:44px;border-radius:11px;background:var(--verde);
+color:#fff;display:flex;align-items:center;justify-content:center;
+font-weight:800;font-size:1.25rem}
+.hd .nm b{display:block;font-size:1rem;line-height:1.2}
+.hd .nm span{font-size:.76rem;color:var(--cinza)}
+.hd .bt{background:var(--verde);color:#fff;padding:9px 16px;border-radius:9px;
+text-decoration:none;font-weight:700;font-size:.85rem;white-space:nowrap}
+.hero{background:linear-gradient(140deg,var(--verde-esc),var(--verde));color:#fff;
+padding:32px 0 28px}
+.hero h1{font-size:1.7rem;line-height:1.2;margin-bottom:8px;max-width:760px}
+.hero p{font-size:.96rem;opacity:.95;max-width:660px}
+.selo{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.2);
+border:1px solid rgba(255,255,255,.35);padding:4px 11px;border-radius:999px;
+font-size:.74rem;font-weight:700;margin-bottom:12px}
+.selo.pend{background:rgba(255,200,0,.25);border-color:rgba(255,220,120,.6)}
+.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:11px;
+padding:13px 15px;font-size:.82rem;color:#78350f;margin:16px 0;line-height:1.55}
+.aviso b{color:#7c2d12}
+.aviso.ruim{background:#fef2f2;border-color:#fecaca;color:#7f1d1d}
+h2.sec{font-size:1.2rem;margin:28px 0 5px}
+h2.sec+p{color:var(--cinza);font-size:.9rem;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.an{background:#fff;border:1px solid var(--borda);border-radius:14px;
+box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column}
+.an .ic{height:110px;background:linear-gradient(135deg,#eef7ec,#d9efd2);
+display:flex;align-items:center;justify-content:center;font-size:2.8rem;
+border-bottom:1px solid var(--borda)}
+.an .bd{padding:15px 16px;flex:1}
+.an h3{font-size:1rem;line-height:1.3;margin-bottom:5px}
+.an .fi{font-size:.78rem;color:var(--cinza);margin-bottom:8px}
+.an .pr{font-size:1.05rem;font-weight:800;color:var(--verde-esc)}
+.an .pr small{display:block;font-size:.68rem;color:var(--cinza);font-weight:500}
+.an .og{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.an .og span{font-size:.68rem;font-weight:700;padding:3px 8px;border-radius:6px;
+background:#eef7ec;color:var(--verde-esc)}
+.an .ac{padding:0 16px 15px;display:grid;gap:7px}
+.an a.b1{display:block;text-align:center;background:var(--verde);color:#fff;
+padding:10px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem}
+.an a.b2{display:block;text-align:center;background:#fff;color:var(--grafite);
+border:1px solid var(--borda);padding:9px;border-radius:9px;text-decoration:none;
+font-weight:700;font-size:.82rem}
+.tab{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;
+overflow:hidden;box-shadow:var(--sombra);font-size:.88rem;margin:14px 0}
+.tab th{background:#eef7ec;text-align:left;padding:11px 13px;font-size:.76rem;
+text-transform:uppercase;letter-spacing:.04em;color:var(--verde-esc)}
+.tab td{padding:11px 13px;border-top:1px solid var(--borda);vertical-align:top}
+.tab td b{color:var(--verde-esc)}
+.tab tr.dest td{background:#f4fbf2}
+footer{background:#121212;color:#c9c9c9;padding:26px 0;font-size:.79rem;margin-top:34px}
+footer b{color:#fff}
+@media(max-width:640px){.hero h1{font-size:1.35rem}.tab{font-size:.8rem}
+.tab th,.tab td{padding:8px 9px}}
+
+.op{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--borda);
+border-radius:12px;padding:15px 17px;margin-bottom:10px;cursor:pointer;font-family:inherit;
+font-size:.95rem;color:var(--grafite)}
+.op:hover{border-color:var(--verde);background:#f4fbf2}
+.op b{display:block;font-size:.98rem;margin-bottom:2px}
+.op span{font-size:.82rem;color:var(--cinza)}
+.cx{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:22px;
+box-shadow:var(--sombra);max-width:560px;margin:22px auto}
+.f{margin-top:12px}
+.f label{display:block;font-size:.8rem;font-weight:700;margin-bottom:5px;color:#374151}
+.f input{width:100%;padding:11px 13px;border:1px solid #d5e0d2;border-radius:9px;
+font-size:.95rem;font-family:inherit}
+.fb{width:100%;margin-top:16px;background:var(--verde);color:#fff;border:none;
+padding:13px;border-radius:10px;font-size:.98rem;font-weight:800;cursor:pointer;
+font-family:inherit}
+.ok{display:none;background:#dcfce7;border:1px solid #86efac;color:#166534;
+padding:15px;border-radius:10px;font-size:.92rem;font-weight:600;margin-top:14px}
+</style></head><body>
+<header><div class="wrap hd"><div class="nm"><b>Rodrimaq</b>
+<span>Implemento — Rodrimaq</span></div></div></header>
+<div class="wrap"><div class="cx">
+  <h2 style="font-size:1.2rem;margin-bottom:5px">Como você quer pagar?</h2>
+  <p style="font-size:.88rem;color:#6b7280;margin-bottom:16px">
+  Escolha uma opção — a resposta já vai junto com seu pedido, e quem responder
+  te chama com a conta pronta.</p>
+  
+      <button class="op" onclick="escolher('pronaf_mais_alimentos','Pronaf Mais Alimentos')">
+        <b>Pronaf Mais Alimentos</b><span>7.5% a.a. · até 120 meses</span>
+      </button>
+      <button class="op" onclick="escolher('consorcio','Consórcio')">
+        <b>Consórcio</b><span>taxa de administração no contrato</span>
+      </button>
+      <button class="op" onclick="escolher('custeio_empresarial','Investimento empresarial (banco)')">
+        <b>Investimento empresarial (banco)</b><span>12.5% a.a. · até 84 meses</span>
+      </button>
+      <button class="op" onclick="escolher('avista_troca','À vista ou com troca')">
+        <b>À vista ou com troca</b><span>negociado com a loja</span>
+      </button>
+  <div id="cad" style="display:none">
+    <div class="f"><label>Seu nome</label><input id="n" placeholder="Nome completo"></div>
+    <div class="f"><label>WhatsApp</label><input id="w" inputmode="tel" placeholder="(54) 99999-9999"></div>
+    <div class="f"><label>Município</label><input id="c" placeholder="Chapada"></div>
+    <button class="fb" onclick="enviar()">Enviar</button>
+  </div>
+  <div class="ok" id="ok">Recebido. Você escolheu <b id="esc"></b>. A Gross
+  responde no WhatsApp com a sua conta.</div>
+  <div class="aviso" style="margin-top:16px">
+    <b>Sem compromisso.</b> Escolher a forma de pagar não gera contrato nem
+    reserva. A simulação é informativa: não é proposta, não é aprovação e não
+    garante taxa.
+  </div>
+</div></div>
+<script>
+var CRM="https://maestro.adapta.one/webhooks/generic/b58fbd780553b4b89037c78e71e9603d2f9b20399c5c5d51fcc7da645d7608a2?secret=e8608a4ceabe54566d591c8daeb06ac4f6c952d5aa84a3ac46962d819f002934", WA="5554992971084", ANUNCIO="rodrimaq-02", LOJA="rodrimaq", ORIGEM="";
+function soDig(s){return (s||'').replace(/\D/g,'');}
+function escolher(k, nome){
+  ORIGEM=k;
+  document.getElementById('cad').style.display='block';
+  document.getElementById('esc').textContent=nome;
+  document.getElementById('cad').scrollIntoView({behavior:'smooth'});
+}
+function enviar(){
+  var n=document.getElementById('n').value.trim(),
+      w=soDig(document.getElementById('w').value),
+      c=document.getElementById('c').value.trim();
+  if(n.length<3){alert('Digite seu nome.');return;}
+  if(w.length<10){alert('Digite um WhatsApp com DDD.');return;}
+  var lead={assunto:'marketplace_loja',titulo:'Interesse em maquina — '+ANUNCIO,
+    nome:n,fone:document.getElementById('w').value,municipio:c,
+    obs:'Anuncio: '+ANUNCIO+' | Loja: '+LOJA+' | Quer pagar por: '+ORIGEM,
+    origem_pagamento:ORIGEM,pagina:'enquete/'+ANUNCIO,
+    utm_source:'portal',utm_medium:'enquete',utm_campaign:ORIGEM};
+  try{fetch(CRM,{method:'POST',mode:'no-cors',
+    headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)});}catch(e){}
+  document.getElementById('ok').style.display='block';
+  document.getElementById('cad').style.display='none';
+}
+</script>
+</body></html>
