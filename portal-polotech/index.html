@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polotech | Concessionária Stara — Erechim e São José do Ouro/RS</title>
+<meta name="description" content="Concessionária Stara em Erechim e São José do Ouro/RS.
+Pulverizadores Imperador, plantadeiras, distribuidores e agricultura de precisão.
+Peça sua cotação com consórcio ou financiamento.">
+<meta property="og:title" content="Polotech | Concessionária Stara — Erechim/RS">
+<meta property="og:description" content="Pulverizadores, plantadeiras e distribuidores Stara
+com cotação de consórcio e financiamento.">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo-polotech.png">
+<style>
+:root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-claro:#6EBA57;--claro:#f7fbf6;
+--grafite:#121212;--cinza:#6b7280;--borda:#e4ece2;--sombra:0 2px 12px rgba(43,99,39,.09);
+--laranja:#f39200}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+background:var(--claro);color:var(--grafite);line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--borda);padding:13px 0;
+position:sticky;top:0;z-index:20}
+.hd{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.hd img{height:40px;width:auto}
+.hd .bt{background:var(--verde);color:#fff;padding:9px 16px;border-radius:9px;
+text-decoration:none;font-weight:700;font-size:.85rem;white-space:nowrap}
+.hero{background:linear-gradient(140deg,var(--verde-esc) 0%,var(--verde) 65%,var(--verde-claro) 100%);
+color:#fff;padding:42px 0 38px}
+.hero .mar{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;
+opacity:.9;font-weight:700;margin-bottom:10px}
+.hero h1{font-size:2rem;line-height:1.15;margin-bottom:12px;max-width:720px}
+.hero p{font-size:1rem;opacity:.95;max-width:640px}
+.hero .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.hero .tags span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:600}
+.faixa{background:#fff;border-bottom:1px solid var(--borda);padding:11px 0;font-size:.82rem}
+.faixa .wrap{display:flex;gap:22px;flex-wrap:wrap;color:var(--cinza)}
+.faixa b{color:var(--grafite)}
+h2.sec{font-size:1.25rem;margin:34px 0 4px}
+h2.sec+p{color:var(--cinza);font-size:.92rem;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.mq{background:#fff;border:1px solid var(--borda);border-radius:14px;
+box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column;
+transition:transform .15s,box-shadow .15s}
+.mq:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(43,99,39,.15)}
+.mq .ico{height:96px;background:linear-gradient(135deg,var(--verde-suave,#eef7ec),#dcf0d6);
+display:flex;align-items:center;justify-content:center;font-size:2.4rem;
+border-bottom:1px solid var(--borda)}
+.mq .bd{padding:15px 16px;flex:1}
+.mq h3{font-size:1rem;line-height:1.3;margin-bottom:7px}
+.mq p{font-size:.855rem;color:#4b5563;line-height:1.5}
+.mq .prec{font-size:.76rem;color:var(--cinza);margin-top:9px;
+padding-top:9px;border-top:1px dashed var(--borda)}
+.mq .prec b{color:var(--verde-esc);font-size:.88rem}
+.mq .ac{padding:0 16px 15px}
+.mq a.bt{display:block;text-align:center;background:var(--verde);color:#fff;
+padding:9px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.84rem}
+.cta-box{background:#fff;border:2px solid var(--verde);border-radius:16px;
+padding:26px;margin:36px 0 20px;box-shadow:var(--sombra)}
+.cta-box h2{font-size:1.3rem;margin-bottom:7px}
+.cta-box p{font-size:.92rem;color:#4b5563;margin-bottom:16px}
+.f{margin-top:14px}
+.f label{display:block;font-size:.8rem;font-weight:700;margin-bottom:5px;color:#374151}
+.f input,.f select,.f textarea{width:100%;padding:11px 13px;border:1px solid #d5e0d2;
+border-radius:9px;font-size:.92rem;font-family:inherit;background:#fff}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--verde-claro);
+outline-offset:1px;border-color:var(--verde)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fb{width:100%;margin-top:16px;background:var(--verde);color:#fff;border:none;
+padding:13px;border-radius:10px;font-size:.98rem;font-weight:800;cursor:pointer;
+font-family:inherit}
+.fb:hover{background:var(--verde-esc)}
+.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:11px;
+padding:13px 15px;font-size:.8rem;color:#78350f;margin:16px 0;line-height:1.55}
+.parc{background:#fff;border:1px solid var(--borda);border-radius:14px;
+padding:20px;margin:14px 0}
+.parc h3{font-size:1.02rem;margin-bottom:10px}
+.parc ol{margin-left:18px;font-size:.9rem;color:#374151}
+.parc li{margin-bottom:7px}
+footer{background:#121212;color:#c9c9c9;padding:26px 0;font-size:.8rem;margin-top:30px}
+footer b{color:#fff}
+.ok{display:none;background:#dcfce7;border:1px solid #86efac;color:#166534;
+padding:14px;border-radius:10px;font-size:.9rem;font-weight:600;margin-top:14px}
+@media(max-width:640px){.hero h1{font-size:1.5rem}.f2{grid-template-columns:1fr}
+.faixa .wrap{gap:12px;font-size:.76rem}}
+</style></head><body>
+
+<header><div class="wrap hd">
+  <img src="logo-polotech.png" alt="Polotech — Concessionária Stara">
+  <a class="bt" href="#cotar">Pedir cotação</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="mar">Concessionária Stara · Erechim e São José do Ouro</div>
+  <h1>A máquina certa, e o jeito de pagar que caiba na safra.</h1>
+  <p>Aqui você vê a linha Stara e pede a cotação em um minuto. Quem responde
+  traz duas contas lado a lado: consórcio e financiamento — para você escolher
+  com número na mão, não no achismo.</p>
+  <div class="tags">
+    <span>Pulverizadores Imperador</span>
+    <span>Plantadeiras</span>
+    <span>Distribuidores</span>
+    <span>Agricultura de precisão</span>
+    <span>Usados</span>
+  </div>
+</div></div>
+
+<div class="faixa"><div class="wrap">
+  <span><b>CNPJ</b> 11.307.590/0001-16</span>
+  <span><b>Erechim</b> Rua Dr. Sidney Guerra, 1877 — Copas Verdes</span>
+  <span><b>Telefone</b> (54) 3522-0171</span>
+  <span><b>Horário</b> Seg a sex, 7h40 às 12h e 13h05 às 17h40</span>
+</div></div>
+
+<div class="wrap">
+  
+      <h2 class="sec">🚿 Pulverizadores</h2>
+      <p>Linha Imperador — barra central e sistema bico a bico.</p>
+      <div class="grid">
+        <div class="mq">
+          <div class="ico">🚿</div>
+          <div class="bd"><h3>Imperador 3.0</h3><p>O único autopropelido 3 em 1 do mundo: pulveriza, distribui e semeia no mesmo rastro.</p>
+            <div class="prec">Referência de valor: <b>R$ 1.270.000 a R$ 1.720.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Imperador 3.0';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">🚿</div>
+          <div class="bd"><h3>Imperador 3000 e 4000</h3><p>Barra central exclusiva, 58% mais calda no alvo. É onde o defensivo deixa de ser desperdício.</p>
+            <div class="prec">Referência de valor: <b>R$ 1.060.000 a R$ 1.430.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Imperador 3000 e 4000';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">🚿</div>
+          <div class="bd"><h3>Imperador 2500</h3><p>Giro inteligente nas 4 rodas: raio 42% menor e até 45% menos amassamento na bordadura.</p>
+            <div class="prec">Referência de valor: <b>R$ 930.000 a R$ 1.260.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Imperador 2500';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">🚿</div>
+          <div class="bd"><h3>Imperador 2000 e 2000 PV</h3><p>Entrada na linha Imperador, sem perder o pacote tecnológico.</p>
+            <div class="prec">Referência de valor: <b>R$ 750.000 a R$ 1.020.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Imperador 2000 e 2000 PV';return true;">Pedir cotação</a></div>
+        </div></div>
+      <h2 class="sec">🌱 Plantadeiras</h2>
+      <p>Linha Stara de semeadura, do pequeno ao grande porte.</p>
+      <div class="grid">
+        <div class="mq">
+          <div class="ico">🌱</div>
+          <div class="bd"><h3>Absoluta</h3><p>Deposição de semente e adubo com controle linha a linha. É aqui que se define o estande da lavoura.</p>
+            <div class="prec">Referência de valor: <b>R$ 800.000 a R$ 1.090.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Absoluta';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">🌱</div>
+          <div class="bd"><h3>Victoria 4950</h3><p>Grande porte: menos parada para abastecer, mais hectare por dia dentro da janela de plantio.</p>
+            <div class="prec">Referência de valor: <b>R$ 1.020.000 a R$ 1.380.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Victoria 4950';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">🌱</div>
+          <div class="bd"><h3>Guapita 33</h3><p>Plantadeira de precisão em porte pequeno — cabe no Pronaf Mais Alimentos.</p>
+            <div class="prec">Referência de valor: <b>R$ 270.000 a R$ 360.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Guapita 33';return true;">Pedir cotação</a></div>
+        </div></div>
+      <h2 class="sec">⚙️ Distribuidores</h2>
+      <p>Distribuição por gravidade e autopropelido com balança.</p>
+      <div class="grid">
+        <div class="mq">
+          <div class="ico">⚙️</div>
+          <div class="bd"><h3>Bruttus 12000 / 18000 / 25000</h3><p>Distribuição por gravidade, até 11,1 m de faixa. Uniformidade em corretivo em pó.</p>
+            <div class="prec">Referência de valor: <b>R$ 330.000 a R$ 440.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Bruttus 12000 / 18000 / 25000';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">⚙️</div>
+          <div class="bd"><h3>Hércules 6.0 e 9.0</h3><p>Autopropelido, com balança. Não precisa de trator e não amassa a lavoura.</p>
+            <div class="prec">Referência de valor: <b>R$ 660.000 a R$ 890.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Hércules 6.0 e 9.0';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">⚙️</div>
+          <div class="bd"><h3>Hércules 10000 / 15000 / 24000 Inox</h3><p>De arrasto, reservatório inox, comporta dupla. Para quem já tem trator na propriedade.</p>
+            <div class="prec">Referência de valor: <b>R$ 220.000 a R$ 290.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Hércules 10000 / 15000 / 24000 Inox';return true;">Pedir cotação</a></div>
+        </div></div>
+      <h2 class="sec">📡 Agricultura de precisão</h2>
+      <p>O que faz a máquina render depois que ela já está na propriedade.</p>
+      <div class="grid">
+        <div class="mq">
+          <div class="ico">📡</div>
+          <div class="bd"><h3>Topper 5500</h3><p>Piloto automático e controlador. Muitas vezes é o primeiro passo, antes de trocar de máquina.</p>
+            <div class="prec">Referência de valor: <b>R$ 70.000 a R$ 90.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Topper 5500';return true;">Pedir cotação</a></div>
+        </div>
+        <div class="mq">
+          <div class="ico">📡</div>
+          <div class="bd"><h3>Telemetria e Syncro</h3><p>A máquina reportando sozinha. Menos parada sem saber por quê.</p>
+            <div class="prec">Referência de valor: <b>R$ 70.000 a R$ 90.000</b><br>
+            valor final depende de configuração</div></div>
+          <div class="ac"><a class="bt" href="#cotar"
+             onclick="document.getElementById('q_maq').value='Telemetria e Syncro';return true;">Pedir cotação</a></div>
+        </div></div>
+
+  <div class="cta-box" id="cotar">
+    <h2>Pedir cotação</h2>
+    <p>Preencha e a resposta vem com <b>consórcio e financiamento lado a lado</b>.
+    Se preferir, o botão do WhatsApp abre a conversa direto.</p>
+    <form id="fq" onsubmit="enviar(event)">
+      <div class="f">
+        <label>O que você procura</label>
+        <select id="q_maq">
+          <option>Imperador 3.0</option><option>Imperador 3000 / 4000</option>
+          <option>Imperador 2500</option><option>Imperador 2000</option>
+          <option>Absoluta</option><option>Victoria 4950</option>
+          <option>Guapita 33</option><option>Bruttus (distribuidor)</option>
+          <option>Hércules (distribuidor)</option><option>Topper 5500 / precisão</option>
+          <option>Usado</option><option>Ainda não sei</option>
+        </select>
+      </div>
+      <div class="f f2">
+        <div><label>Seu nome</label><input id="q_nome" placeholder="Nome completo"></div>
+        <div><label>WhatsApp</label><input id="q_fone" inputmode="tel" placeholder="(54) 99999-9999"></div>
+      </div>
+      <div class="f f2">
+        <div><label>Município</label><input id="q_cid" placeholder="Erechim"></div>
+        <div><label>Como pretende pagar</label>
+          <select id="q_pg">
+            <option>Quero ver as duas opções</option>
+            <option>Consórcio</option>
+            <option>Financiamento bancário</option>
+            <option>Tenho entrada, quero usar</option>
+            <option>À vista / troca</option>
+          </select></div>
+      </div>
+      <div class="f">
+        <label>Observação (opcional)</label>
+        <textarea id="q_obs" rows="2" placeholder="Ex.: tenho 400 ha de soja, quero trocar uma plantadeira de 2016"></textarea>
+      </div>
+      <button class="fb" type="submit">Receber a cotação</button>
+      <div class="ok" id="q_ok">Recebido! A resposta chega no WhatsApp informado.
+      Se quiser adiantar, chame no botão verde.</div>
+    </form>
+    <div class="aviso">
+      <b>Transparência:</b> valores mostrados são referência para simulação.
+      Quem fecha o preço da máquina é a Polotech. Consórcio não tem juro — tem
+      taxa de administração — e a contemplação depende de sorteio ou lance,
+      nunca de promessa. Financiamento é estimativa; aprovação e taxa são do banco.
+    </div>
+    <a class="bt" style="display:block;text-align:center;background:#25d366;color:#fff;
+       padding:13px;border-radius:10px;text-decoration:none;font-weight:800"
+       target="_blank" rel="noopener"
+       href="https://wa.me/5554992971084?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Polotech%20e%20quero%20uma%20cota%C3%A7%C3%A3o.">
+       Falar no WhatsApp agora
+    </a>
+  </div>
+
+  <div class="parc">
+    <h3>Como funciona a parceria com a Gross Negócios</h3>
+    <ol>
+      <li>Você pede a cotação aqui (ou pelo seu link de vendedor).</li>
+      <li>A Gross Negócios monta <b>duas contas</b>: consórcio com o grupo que
+      realmente contempla, e financiamento bancário com a linha certa.</li>
+      <li>Você apresenta ao cliente com número na mão.</li>
+      <li>Fechou a máquina, a Polotech emite. A Gross cuida da parte do
+      consórcio e do crédito.</li>
+    </ol>
+    <p style="font-size:.86rem;color:#6b7280;margin-top:10px">
+    A Gross Negócios é assessoria: atua como <b>indicadora</b> de consórcio.
+    Quem atende o consorciado é a equipe da Gross, junto da administradora.</p>
+  </div>
+
+  <div class="aviso">
+    <b>Vendedor da Polotech?</b> Peça seu link de divulgação para a Gross. Cada
+    vendedor tem o seu, e a cotação que chega pelo seu link já vem marcada com
+    o seu nome — não se perde indicação.
+  </div>
+</div>
+
+<footer><div class="wrap">
+  <b>Polotech Agricultura de Precisão Ltda</b> · CNPJ 11.307.590/0001-16 · Erechim/RS e São José do Ouro/RS<br>
+  Concessionária Stara · Certificada StarPeS · Concessionária Ouro 2021<br>
+  <span style="opacity:.7">Site montado por Gross Negócios · Assessoria agrícola, seguros,
+  imóveis e consórcios · (54) 99297-1084</span>
+</div></footer>
+
+<script>
+var CRM="https://maestro.adapta.one/webhooks/generic/b58fbd780553b4b89037c78e71e9603d2f9b20399c5c5d51fcc7da645d7608a2?secret=e8608a4ceabe54566d591c8daeb06ac4f6c952d5aa84a3ac46962d819f002934", WA="5554992971084";
+function soDig(s){return (s||'').replace(/\D/g,'');}
+function enviar(ev){
+  ev.preventDefault();
+  var nome=document.getElementById('q_nome').value.trim();
+  var fone=soDig(document.getElementById('q_fone').value);
+  if(nome.length<3){alert('Digite seu nome.');return;}
+  if(fone.length<10){alert('Digite um WhatsApp v\u00e1lido com DDD.');return;}
+  var maq=document.getElementById('q_maq').value;
+  var pg=document.getElementById('q_pg').value;
+  var obs=document.getElementById('q_obs').value;
+  // codigo do vendedor que divulgou (vem no ?v= do link)
+  var p=new URLSearchParams(location.search);
+  var vendedor=p.get('v')||localStorage.getItem('gross_vend')||'';
+  if(p.get('v')){try{localStorage.setItem('gross_vend',p.get('v'));}catch(e){}}
+  var lead={assunto:'marketplace_loja',titulo:'Polotech — cotação de máquina',
+    nome:nome,fone:document.getElementById('q_fone').value,
+    municipio:document.getElementById('q_cid').value,
+    obs:'Máquina: '+maq+' | Pagamento: '+pg+' | '+obs+
+        (vendedor?' | Indicado por: '+vendedor:''),
+    pagina:'polotech/vitrine',utm_source:'polotech',utm_medium:'site_loja',
+    utm_campaign:vendedor?('vendedor_'+vendedor):'organico'};
+  try{fetch(CRM,{method:'POST',mode:'no-cors',
+    headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)});}catch(e){}
+  document.getElementById('q_ok').style.display='block';
+  document.getElementById('fq').reset();
+}
+</script>
+</body></html>
