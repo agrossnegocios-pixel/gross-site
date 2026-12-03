@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pronaf 2026/2027: quanto custa financiar cada lavoura | Gross Negócios</title>
+<meta name="description" content="A taxa do Pronaf custeio muda conforme o que você planta:
+soja 7,5%, milho e trigo e feijão e leite 2%, aveia e canola e suinocultura 5,5%.
+Tabela por atividade, com fonte no MDA, vigência 30/06/2027.">
+<meta property="og:title" content="Pronaf: cada lavoura paga uma taxa diferente">
+<meta property="og:description" content="Soja 7,5%. Feijão e leite 2%. Suinocultura 5,5%.
+A atividade escolhe a taxa — quase ninguém sabe disso.">
+<meta property="og:type" content="article">
+<style>
+:root{--verde:#3d8b37;--verde-esc:#2b6327;--verde-claro:#6EBA57;--claro:#f7fbf6;
+--grafite:#121212;--cinza:#6b7280;--borda:#e4ece2;--sombra:0 2px 12px rgba(43,99,39,.09);
+--ruim:#b0342a;--ouro:#b8860b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+background:var(--claro);color:var(--grafite);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--borda);padding:13px 0}
+.hd{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.hd img{height:38px}
+.hd a{background:var(--verde);color:#fff;padding:9px 15px;border-radius:9px;
+text-decoration:none;font-weight:700;font-size:.85rem}
+.hero{background:linear-gradient(140deg,var(--verde-esc),var(--verde));color:#fff;
+padding:34px 0 30px}
+.hero h1{font-size:1.8rem;line-height:1.16;margin-bottom:10px;max-width:760px}
+.hero p{font-size:1rem;opacity:.95;max-width:640px}
+.hero .destaque{margin-top:16px;background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);border-radius:11px;padding:13px 16px;
+font-size:.92rem;max-width:700px}
+h2.sec{font-size:1.24rem;margin:30px 0 6px}
+h2.sec+p{color:var(--cinza);font-size:.92rem;margin-bottom:14px}
+.taxas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:11px}
+.at{background:#fff;border:1px solid var(--borda);border-radius:13px;
+padding:15px 17px;box-shadow:var(--sombra);border-left:5px solid var(--borda)}
+.at.f1{border-left-color:#0f7a3d}
+.at.f2{border-left-color:var(--verde)}
+.at.f3{border-left-color:var(--ouro)}
+.at.f4{border-left-color:var(--ruim)}
+.at h3{font-size:.98rem;margin-bottom:3px}
+.at .pct{font-size:1.75rem;font-weight:800;line-height:1.1;color:var(--verde-esc)}
+.at.f3 .pct{color:#8a6100}
+.at.f4 .pct{color:var(--ruim)}
+.at .pct small{font-size:.7rem;font-weight:600;color:var(--cinza);display:block}
+.at .ob{font-size:.78rem;color:#4b5563;margin-top:7px;line-height:1.4}
+.at .ob b{color:var(--grafite)}
+.faixas{background:#fff;border:1px solid var(--borda);border-radius:13px;
+padding:18px 22px;margin:14px 0;box-shadow:var(--sombra)}
+.faixas h3{font-size:1rem;margin-bottom:10px}
+.faixas ul{list-style:none;margin-bottom:12px}
+.faixas li{font-size:.87rem;padding:4px 0;color:#374151}
+.faixas .tag{display:inline-block;font-size:.7rem;font-weight:800;padding:2px 8px;
+border-radius:6px;margin-right:8px;color:#fff}
+.calc{background:#fff;border:2px solid var(--verde);border-radius:15px;
+padding:22px;margin:22px 0;box-shadow:var(--sombra)}
+.calc h3{font-size:1.14rem;margin-bottom:6px}
+.calc p{font-size:.9rem;color:#4b5563;margin-bottom:14px}
+.f{margin-top:12px}
+.f label{display:block;font-size:.8rem;font-weight:700;margin-bottom:5px;color:#374151}
+.f input,.f select{width:100%;padding:11px 13px;border:1px solid #d5e0d2;
+border-radius:9px;font-size:.95rem;font-family:inherit;background:#fff}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res{background:#f4fbf2;border:1px solid #c9e6c2;border-radius:11px;
+padding:15px 17px;margin-top:14px;display:none}
+.res.on{display:block}
+.res .big{font-size:1.7rem;font-weight:800;color:var(--verde-esc);line-height:1.1}
+.res .d{font-size:.84rem;color:#4b5563;margin-top:5px}
+.erros{background:#fef2f2;border:1px solid #fecaca;border-radius:12px;
+padding:16px 20px;margin:16px 0}
+.erros h3{font-size:.98rem;color:#7f1d1d;margin-bottom:9px}
+.erros li{font-size:.85rem;color:#7f1d1d;margin-bottom:6px;padding-left:16px;position:relative}
+.erros li:before{content:"!";position:absolute;left:0;font-weight:900}
+.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:11px;
+padding:14px 16px;font-size:.83rem;color:#78350f;margin:16px 0;line-height:1.55}
+.aviso b{color:#7c2d12}
+footer{background:#121212;color:#c9c9c9;padding:24px 0;font-size:.79rem;margin-top:30px}
+footer b{color:#fff}
+@media(max-width:640px){.hero h1{font-size:1.35rem}.f2{grid-template-columns:1fr}}
+</style>  <link rel="canonical" href="https://agrossnegocios-pixel.github.io/gross-site/pronaf-lavoura.html">
+</head><body>
+
+<header><div class="wrap hd">
+  <img src="logo-gross-120.png" alt="Gross Negócios">
+  <a href="#calc">Calcular a minha</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>No Pronaf, a taxa não depende do tamanho do produtor. Depende do que ele planta.</h1>
+  <p>Soja paga 7,5%. Feijão e leite pagam 2%. Aveia, canola e suíno pagam 5,5%.
+  Está na mesma linha de crédito, com a mesma família e o mesmo limite — só muda
+  a atividade.</p>
+  <div class="destaque">
+    <b>Numa conta de R$ 200 mil, a diferença entre 7,5% e 2% passa de R$ 11 mil
+    por ano.</b> É uma plantadeira. E é a decisão que se toma no plantio, não no banco.
+  </div>
+</div></div>
+
+<div class="wrap">
+
+  <h2 class="sec">A taxa de cada atividade da nossa região</h2>
+  <p>Da mais barata para a mais cara. Fonte: MDA, plano safra 2026/2027 — vigência até 30/06/2027.</p>
+  <div class="taxas">
+      <div class="at f2">
+        <h3>Apicultura</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">Faixa I; meliponicultura (abelha nativa) vai a 1%</div>
+      </div>
+      <div class="at f2">
+        <h3>Feijão</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">alimento básico — o feijão é dos mais baratos de financiar</div>
+      </div>
+      <div class="at f2">
+        <h3>Fruticultura</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">banana, laranja, tangerina, abacaxi, uva e olerícolas a 2%; as demais frutas a 5,5% — conferir a espécie</div>
+      </div>
+      <div class="at f2">
+        <h3>Leite (bovinocultura de leite)</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">custeio pecuário da Faixa I</div>
+      </div>
+      <div class="at f2">
+        <h3>Milho</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">2% SÓ até R$ 28 mil somados no ano; acima disso, 5,5%</div>
+      </div>
+      <div class="at f2">
+        <h3>Piscicultura / aquicultura</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">aquicultura e pesca são Faixa I</div>
+      </div>
+      <div class="at f2">
+        <h3>Trigo</h3>
+        <div class="pct">2.0%<small>ao ano</small></div>
+        <div class="ob">alimento básico, taxa cheia de 2%</div>
+      </div>
+      <div class="at f3">
+        <h3>Aveia</h3>
+        <div class="pct">5.5%<small>ao ano</small></div>
+        <div class="ob">não está na lista de alimentos básicos</div>
+      </div>
+      <div class="at f3">
+        <h3>Canola</h3>
+        <div class="pct">5.5%<small>ao ano</small></div>
+        <div class="ob">demais lavouras</div>
+      </div>
+      <div class="at f3">
+        <h3>Suinocultura</h3>
+        <div class="pct">5.5%<small>ao ano</small></div>
+        <div class="ob">NÃO entra na Faixa de 2%</div>
+      </div>
+      <div class="at f4">
+        <h3>Soja</h3>
+        <div class="pct">7.5%<small>ao ano</small></div>
+        <div class="ob">a mais alta do custeio — é commodity de exportação</div>
+      </div></div>
+
+  <h2 class="sec">As quatro faixas, por dentro</h2>
+  <p>Quatro taxas, quatro grupos. Quem está numa não paga preço da outra.</p>
+  <div class="faixas">
+    <h3><span class="tag" style="background:#0f7a3d">1.0% a.a.</span>sistemas agroecológicos, produção orgânica e produtos da sociobiodiversidade (inclui meliponicultura, erva-mate, pinhão)</h3>
+    <ul>
+      
+      
+    </ul>
+    <h3><span class="tag" style="background:var(--verde)">2.0% a.a.</span>alimentos básicos e pecuária de leite/pequeno porte</h3>
+    <ul>
+      <li><b>Entram:</b> arroz, feijão, trigo, mandioca, amendoim, alho, tomate, cebola, batata-doce, batata-inglesa, abacaxi, banana, laranja, tangerina, olerícolas, erva-mate, bovinocultura de LEITE, apicultura, aquicultura e pesca, avicultura de postura, ovinocultura, caprinocultura</li>
+      <li style='color:#8a6100'>⚠ milho entra aqui SOMENTE se as operações somadas ficarem até R$ 28 mil por beneficiário no ano agrícola</li>
+    </ul>
+    <h3><span class="tag" style="background:#b8860b">5.5% a.a.</span>demais produtos e criações não listados nas outras faixas</h3>
+    <ul>
+      <li><b>Entram:</b> aveia, canola, cevada, centeio, triticale, girassol, milho ACIMA de R$ 28 mil, suinocultura, fruticultura não citada na Faixa I</li>
+      <li style='color:#7f1d1d'>⚠ suinocultura NÃO está na Faixa de 2% — paga 5,5%. É o erro mais comum de quem promete 2% para todo mundo.</li>
+    </ul>
+    <h3><span class="tag" style="background:var(--ruim)">7.5% a.a.</span>commodity de exportação e corte</h3>
+    <ul>
+      <li><b>Entram:</b> soja, algodão, bovinocultura de CORTE</li>
+      
+    </ul></div>
+
+  <div class="erros">
+    <h3>Os cinco erros que custam caro</h3>
+    <ul><li>Prometer 2% para soja — soja é 7,5%, o dobro e meio.</li><li>Prometer 2% para suinocultura — é 5,5%.</li><li>Prometer 2% para o milho inteiro — só até R$ 28 mil somados no ano.</li><li>Esquecer que a aveia e a canola não estão na lista de alimentos básicos — são 5,5%.</li><li>Dizer que o 2% vale para qualquer produtor familiar — vale para quem se enquadra no Pronaf, com CAF ativa, e o banco é quem confirma.</li></ul>
+  </div>
+
+  <div class="calc" id="calc">
+    <h3>Calcular a minha</h3>
+    <p>Escolha a atividade e o valor. A parcela sai na hora, no prazo padrão da cultura.</p>
+    <div class="f">
+      <label>Atividade</label>
+      <select id="c_at" onchange="calc()"><option value="2.0">Apicultura (2.0%)</option><option value="2.0">Feijão (2.0%)</option><option value="2.0">Fruticultura (2.0%)</option><option value="2.0">Leite (bovinocultura de leite) (2.0%)</option><option value="2.0">Milho (2.0%)</option><option value="2.0">Piscicultura / aquicultura (2.0%)</option><option value="2.0">Trigo (2.0%)</option><option value="5.5">Aveia (5.5%)</option><option value="5.5">Canola (5.5%)</option><option value="5.5">Suinocultura (5.5%)</option><option value="7.5">Soja (7.5%)</option></select>
+    </div>
+    <div class="f f2">
+      <div><label>Valor do custeio (R$)</label>
+        <input id="c_val" inputmode="numeric" value="200000" oninput="calc()"></div>
+      <div><label>Prazo (meses)</label>
+        <select id="c_pz" onchange="calc()">
+          <option value="11">11 meses — demais culturas</option>
+          <option value="20">20 meses — fruticultura e café</option>
+          <option value="24">24 meses — culturas bienais</option>
+        </select></div>
+    </div>
+    <div class="res" id="c_res">
+      <div class="big" id="c_parc">—</div>
+      <div class="d" id="c_det">—</div>
+    </div>
+    <div class="aviso" style="margin-top:14px">
+      <b>Isto é estimativa.</b> O Pronaf tem taxa prefixada, mas o enquadramento,
+      o limite e a liberação são do banco. Esta conta não é proposta nem
+      aprovação de crédito.
+    </div>
+  </div>
+
+  <div class="aviso">
+    <b>Para quem vale:</b> produtor com CAF ativa, renda de enquadramento até
+    R$ 500 mil, limite de <b>R$ 250 mil</b> por beneficiário no custeio. O banco
+    é quem confirma o enquadramento — e é ele que aplica a taxa final.
+  </div>
+</div>
+
+<footer><div class="wrap">
+  <b>Gross Negócios</b> · Assessoria agrícola, seguros, imóveis e consórcios<br>
+  CNPJ 47.390.872/0001-77 · Chapada/RS · (54) 99297-1084<br>
+  <span style="opacity:.7">Fonte: MDA, Resumo das linhas do Pronaf 2026/2027 ·
+  Circular BNDES SUP/ADIG 90/2026 · MCR 10-4 · consulta em 03/12/2026</span>
+</div></footer>
+
+<script>
+function soDig(s){return (s||'').replace(/\D/g,'');}
+function brl(v){return v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+function calc(){
+  var t=parseFloat(document.getElementById('c_at').value);
+  var v=parseFloat(soDig(document.getElementById('c_val').value)||'0');
+  var n=parseInt(document.getElementById('c_pz').value,10);
+  if(!v || !n){document.getElementById('c_res').className='res';return;}
+  var i=Math.pow(1+t/100, 1/12)-1;          // taxa efetiva mensal
+  var parc = i>0 ? v*i/(1-Math.pow(1+i,-n)) : v/n;
+  var total = parc*n;
+  document.getElementById('c_res').className='res on';
+  document.getElementById('c_parc').textContent='R$ '+brl(parc)+'/mês';
+  document.getElementById('c_det').innerHTML =
+    'Sobre R$ '+brl(v)+' em '+n+' meses a '+t.toFixed(1)+'% ao ano.<br>'+
+    'Total pago: <b>R$ '+brl(total)+'</b> — '+
+    'custo do dinheiro: <b>R$ '+brl(total-v)+'</b>.';
+}
+calc();
+</script>
+</body></html>
