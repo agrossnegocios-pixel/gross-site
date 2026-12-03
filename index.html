@@ -375,6 +375,19 @@ margin-top:2px}
         border-radius:7px;font-size:.88rem;color:var(--verde-esc);margin-bottom:18px}
 
 /* ── rodapé ── */
+.faq-sec{padding:52px 0 8px;background:#fff}
+.faq-lista{display:grid;grid-template-columns:1fr;gap:10px;max-width:860px}
+.faq-lista details{border:1px solid var(--borda);border-radius:10px;
+  background:#fbfcfa;padding:0 16px;transition:.15s}
+.faq-lista details[open]{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.faq-lista summary{cursor:pointer;font-weight:700;padding:15px 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  color:var(--grafite);font-size:.95rem}
+.faq-lista summary::-webkit-details-marker{display:none}
+.faq-lista summary::after{content:"+";color:var(--verde);font-weight:800;font-size:1.3rem}
+.faq-lista details[open] summary::after{content:"2"}
+.faq-lista p{margin:0 0 16px;color:#4a544a;line-height:1.65;font-size:.9rem}
+.faq-lista a{color:var(--verde-esc);font-weight:700}
 footer{background:var(--grafite);color:#c9d3c6;padding:52px 0 28px;font-size:.87rem}
 .rod-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:34px;margin-bottom:34px}
 footer h4{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:13px}
@@ -416,6 +429,70 @@ footer a:hover{color:var(--verde-claro)}
   <meta property="og:url" content="https://agrossnegocios-pixel.github.io/gross-site/">
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Onde fica a Gross Negócios?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ficamos na Rua Padre Anchieta, 244, Centro, em Chapada/RS, CEP 99530-000. Atendemos Chapada, Carazinho e toda a região norte do Rio Grande do Sul, e clientes de todo o Brasil à distância."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Qual o telefone da Gross Negócios?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O telefone e WhatsApp é (54) 9297-1084. O escritório atende de segunda a sexta, das 8h às 17h."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A Gross Negócios faz crédito rural?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sim. Trabalhamos com custeio, investimento, Pronaf, Pronamp e demais linhas de crédito rural, com acompanhamento do projeto até o contrato."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quais seguros a Gross Negócios oferece?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Seguro agrícola de lavoura, seguro de máquinas e implementos, seguro de galpão e de veículos. A cotação é sem compromisso."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A Gross Negócios vende consórcio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sim, atuamos como correspondente na apresentação de consórcios de máquina, veículo, terra e imóvel. A administração é de administradora autorizada pelo Banco Central do Brasil."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A Gross Negócios atende em Carazinho?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sim. Atendemos Chapada, Carazinho e toda a região norte do RS. O atendimento pode ser presencial no escritório em Chapada ou à distância por WhatsApp."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A Gross Negócios faz avaliação e georreferenciamento?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sim. Fazemos assessoria agronômica, laudo de avaliação e georreferenciamento de imóvel rural."
+   }
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -684,6 +761,56 @@ footer a:hover{color:var(--verde-claro)}
 </section>
 
 </main>
+
+
+<section id="duvidas" class="faq-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="etiqueta">Dúvidas frequentes</span>
+        <h2>O que o produtor mais pergunta</h2>
+      </div>
+    </div>
+    <div class="faq-lista">
+      <details>
+        <summary>Onde fica a Gross Negócios?</summary>
+        <p>Rua Padre Anchieta, 244, Centro, Chapada/RS, CEP 99530-000. Atendemos
+        Chapada, Carazinho e toda a região norte do RS, e clientes de todo o
+        Brasil à distância.</p>
+      </details>
+      <details>
+        <summary>Qual o telefone da Gross Negócios?</summary>
+        <p><a href="tel:+555492971084">(54) 9297-1084</a> — telefone e WhatsApp.
+        Atendimento de segunda a sexta, das 8h às 17h.</p>
+      </details>
+      <details>
+        <summary>A Gross faz crédito rural?</summary>
+        <p>Sim. Custeio, investimento, Pronaf, Pronamp e demais linhas, com
+        acompanhamento do projeto até o contrato.</p>
+      </details>
+      <details>
+        <summary>Quais seguros a Gross oferece?</summary>
+        <p>Seguro agrícola de lavoura, máquinas e implementos, galpão e veículos.
+        Cotação sem compromisso.</p>
+      </details>
+      <details>
+        <summary>A Gross vende consórcio?</summary>
+        <p>Sim, na apresentação de consórcio de máquina, veículo, terra e imóvel.
+        A administração é de administradora autorizada pelo Banco Central.</p>
+      </details>
+      <details>
+        <summary>A Gross atende em Carazinho?</summary>
+        <p>Sim. Chapada, Carazinho e região norte do RS — presencial no escritório
+        ou à distância por WhatsApp.</p>
+      </details>
+      <details>
+        <summary>A Gross faz avaliação e georreferenciamento?</summary>
+        <p>Sim. Assessoria agronômica, laudo de avaliação e georreferenciamento de
+        imóvel rural.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
