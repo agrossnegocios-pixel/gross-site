@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clima em Chapada e Carazinho · Gross Negócios</title>
+<meta name="description" content="Previsão do tempo e histórico de chuva em Chapada e Carazinho, Norte do RS.">
+<style>
+:root{--v:#3d8b37;--e:#2b6327;--cl:#f7fbf6;--g:#121212;--cz:#6b7280;--bd:#e4ece2;
+--azul:#1e5f9e;--agua:#2b8cc4;--lar:#b45309}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+background:var(--cl);color:var(--g);line-height:1.5}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(140deg,var(--e),var(--v));color:#fff;padding:28px 0}
+header h1{font-size:1.5rem} header p{font-size:.88rem;opacity:.93;margin-top:5px}
+.cid{background:#fff;border:1px solid var(--bd);border-radius:16px;margin:16px 0;
+overflow:hidden;box-shadow:0 2px 12px rgba(43,99,39,.07)}
+.cid h2{padding:15px 20px;font-size:1.1rem;border-bottom:1px solid var(--bd);
+background:#fbfdfa;display:flex;justify-content:space-between;align-items:center}
+.cid h2 small{font-size:.72rem;color:var(--cz);font-weight:400}
+.agora{display:flex;gap:18px;padding:18px 20px;align-items:center;flex-wrap:wrap;
+border-bottom:1px solid var(--bd)}
+.agora .big{font-size:2.6rem;font-weight:800;line-height:1}
+.agora .desc{font-size:.92rem}
+.agora .sub{font-size:.78rem;color:var(--cz)}
+.horas{display:flex;gap:0;overflow-x:auto;padding:0;border-bottom:1px solid var(--bd)}
+.h{flex:1;min-width:74px;text-align:center;padding:11px 5px;font-size:.76rem;
+border-right:1px solid #f1f5ef}
+.h b{display:block;font-size:.95rem;margin:3px 0}
+.h .c{color:var(--agua);font-size:.72rem}
+.dias{padding:4px 0}
+.d{display:flex;align-items:center;gap:12px;padding:9px 20px;
+border-bottom:1px solid #f6f9f4;font-size:.86rem}
+.d:last-child{border:0}
+.d .sem{min-width:88px;font-weight:600}
+.d .ic{font-size:1.15rem}
+.d .tx{flex:1;color:#4b5563;font-size:.82rem}
+.d .tp{font-variant-numeric:tabular-nums;min-width:78px;text-align:right}
+.d .tp b{font-weight:700}
+.d .ch{color:var(--agua);min-width:62px;text-align:right;font-size:.8rem}
+.sec{padding:16px 20px;border-top:1px solid var(--bd)}
+.sec h3{font-size:.92rem;margin-bottom:10px}
+.kpis{display:flex;gap:9px;flex-wrap:wrap}
+.k{background:var(--cl);border:1px solid var(--bd);border-radius:10px;
+padding:10px 14px;flex:1;min-width:110px}
+.k .n{font-size:1.25rem;font-weight:800;color:var(--azul)}
+.k .l{font-size:.68rem;color:var(--cz);text-transform:uppercase;letter-spacing:.03em}
+.barras{display:flex;align-items:flex-end;gap:4px;height:120px;margin:12px 0 4px;
+border-bottom:1px solid var(--bd);padding-bottom:2px}
+.b{flex:1;background:var(--agua);border-radius:3px 3px 0 0;position:relative;
+min-height:2px;opacity:.85}
+.b.norm{background:#cbd5e1}
+.b.parc{background:repeating-linear-gradient(45deg,var(--agua),var(--agua) 3px,#8ecfec 3px,#8ecfec 6px)}
+.legenda{display:flex;gap:14px;font-size:.7rem;color:var(--cz);flex-wrap:wrap}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:11px;
+padding:14px 17px;font-size:.83rem;color:#78350f;margin:14px 0}
+.aviso b{color:#7c2d12}
+.aviso code{background:#fef3c7;padding:1px 5px;border-radius:4px;font-size:.8rem}
+footer{background:#121212;color:#c9c9c9;padding:22px 0;font-size:.76rem;
+text-align:center;line-height:1.7;margin-top:22px}
+footer a{color:#8ecfec}
+@media(max-width:600px){.agora .big{font-size:2rem}.d .tx{display:none}}
+</style></head><body>
+
+<header><div class="wrap">
+  <h1>Clima na região</h1>
+  <p>Chapada e Carazinho · previsão do yr.no e histórico de chuva
+  · atualizado em 04/12/2026</p>
+</div></header>
+
+<div class="wrap">
+  
+    <div class="cid">
+      <h2>Chapada <small>-28.059, -53.066</small></h2>
+      <div class="agora">
+        <div class="big">15°</div>
+        <div>
+          <div class="desc">⛅ Parcialmente nublado</div>
+          <div class="sub">vento 5 km/h · previsão atualizada 2026-12-04 09:21 UTC</div>
+        </div>
+      </div>
+      <div class="horas"><div class="h">10:00<div style="font-size:1.1rem">⛅</div><b>15°</b><div class="c">0.0 mm</div></div><div class="h">11:00<div style="font-size:1.1rem">⛅</div><b>18°</b><div class="c">0.0 mm</div></div><div class="h">12:00<div style="font-size:1.1rem">⛅</div><b>20°</b><div class="c">0.0 mm</div></div><div class="h">13:00<div style="font-size:1.1rem">⛅</div><b>21°</b><div class="c">0.0 mm</div></div><div class="h">14:00<div style="font-size:1.1rem">⛅</div><b>23°</b><div class="c">0.0 mm</div></div><div class="h">15:00<div style="font-size:1.1rem">⛅</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">16:00<div style="font-size:1.1rem">⛅</div><b>25°</b><div class="c">0.0 mm</div></div><div class="h">17:00<div style="font-size:1.1rem">⛅</div><b>25°</b><div class="c">0.0 mm</div></div><div class="h">18:00<div style="font-size:1.1rem">⛅</div><b>25°</b><div class="c">0.0 mm</div></div><div class="h">19:00<div style="font-size:1.1rem">⛅</div><b>25°</b><div class="c">0.0 mm</div></div><div class="h">20:00<div style="font-size:1.1rem">⛅</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">21:00<div style="font-size:1.1rem">⛅</div><b>23°</b><div class="c">0.0 mm</div></div></div>
+      <div class="dias"><div class="d"><span class="sem">Sexta</span><span class="ic">⛅</span><span class="tx">Parcialmente nublado</span><span class="tp"><b>25°</b> / 15°</span><span class="ch">0 mm</span></div><div class="d"><span class="sem">Sábado</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>28°</b> / 15°</span><span class="ch">4.7 mm</span></div><div class="d"><span class="sem">Domingo</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>26°</b> / 19°</span><span class="ch">35.4 mm</span></div><div class="d"><span class="sem">Segunda</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>27°</b> / 18°</span><span class="ch">1.3 mm</span></div><div class="d"><span class="sem">Terça</span><span class="ic">☀️</span><span class="tx">Céu limpo</span><span class="tp"><b>29°</b> / 17°</span><span class="ch">0 mm</span></div><div class="d"><span class="sem">Quarta</span><span class="ic">🌦️</span><span class="tx">Chuva fraca</span><span class="tp"><b>24°</b> / 20°</span><span class="ch">22.8 mm</span></div><div class="d"><span class="sem">Quinta</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>26°</b> / 20°</span><span class="ch">8.1 mm</span></div></div>
+      
+      <div class="sec">
+        <h3>Chuva — histórico e acumulado</h3>
+        <div class="kpis">
+          <div class="k"><div class="n">12.2 mm</div><div class="l">este mês</div></div>
+          <div class="k"><div class="n">200.5 mm</div><div class="l">últimos 30 dias</div></div>
+          <div class="k"><div class="n">1889.5 mm</div><div class="l">no ano</div></div>
+          <div class="k"><div class="n">175.5 mm</div><div class="l">normal de dezembro</div></div>
+        </div>
+        <p style="font-size:.78rem;color:#4b5563;margin-top:9px">
+          +0 mm que os mesmos 30 dias do ano passado</p>
+        <div class="barras"><div class="b " style="height:30px" title="Jan/25: 86.0 mm (normal 102.7)"></div><div class="b " style="height:36px" title="Fev/25: 104.0 mm (normal 126.9)"></div><div class="b " style="height:14px" title="Mar/25: 41.4 mm (normal 76.1)"></div><div class="b " style="height:43px" title="Abr/25: 121.8 mm (normal 176.5)"></div><div class="b " style="height:67px" title="Mai/25: 190.5 mm (normal 259.4)"></div><div class="b " style="height:89px" title="Jun/25: 254.2 mm (normal 241.7)"></div><div class="b " style="height:14px" title="Jul/25: 42.1 mm (normal 130.9)"></div><div class="b " style="height:45px" title="Ago/25: 128.1 mm (normal 162.6)"></div><div class="b " style="height:59px" title="Set/25: 167.8 mm (normal 162.6)"></div><div class="b " style="height:79px" title="Out/25: 224.8 mm (normal 222.0)"></div><div class="b " style="height:34px" title="Nov/25: 98.3 mm (normal 154.2)"></div><div class="b " style="height:110px" title="Dez/25: 311.3 mm (normal 175.5)"></div><div class="b " style="height:16px" title="Jan/26: 47.8 mm (normal 102.7)"></div><div class="b " style="height:31px" title="Fev/26: 88.4 mm (normal 126.9)"></div><div class="b " style="height:24px" title="Mar/26: 69.4 mm (normal 76.1)"></div><div class="b " style="height:49px" title="Abr/26: 140.8 mm (normal 176.5)"></div><div class="b " style="height:52px" title="Mai/26: 148.3 mm (normal 259.4)"></div><div class="b " style="height:52px" title="Jun/26: 147.8 mm (normal 241.7)"></div><div class="b " style="height:98px" title="Jul/26: 277.9 mm (normal 130.9)"></div><div class="b " style="height:96px" title="Ago/26: 273.3 mm (normal 162.6)"></div><div class="b " style="height:69px" title="Set/26: 195.5 mm (normal 162.6)"></div><div class="b " style="height:87px" title="Out/26: 247.7 mm (normal 222.0)"></div><div class="b " style="height:84px" title="Nov/26: 240.4 mm (normal 154.2)"></div><div class="b parcial" style="height:4px" title="Dez/26: 12.2 mm (normal 175.5)"></div></div>
+        <div class="legenda">
+          <span><i style="background:var(--agua)"></i>chuva do mês</span>
+          <span><i style="background:#cbd5e1"></i>normal histórica do mês</span>
+          <span><i style="background:repeating-linear-gradient(45deg,var(--agua),var(--agua) 3px,#8ecfec 3px,#8ecfec 6px)"></i>mês em curso</span>
+        </div>
+      </div>
+    </div>
+    <div class="cid">
+      <h2>Carazinho <small>-28.298, -52.794</small></h2>
+      <div class="agora">
+        <div class="big">14°</div>
+        <div>
+          <div class="desc">⛅ Parcialmente nublado</div>
+          <div class="sub">vento 4 km/h · previsão atualizada 2026-12-04 09:21 UTC</div>
+        </div>
+      </div>
+      <div class="horas"><div class="h">10:00<div style="font-size:1.1rem">⛅</div><b>14°</b><div class="c">0.0 mm</div></div><div class="h">11:00<div style="font-size:1.1rem">⛅</div><b>17°</b><div class="c">0.0 mm</div></div><div class="h">12:00<div style="font-size:1.1rem">⛅</div><b>19°</b><div class="c">0.0 mm</div></div><div class="h">13:00<div style="font-size:1.1rem">⛅</div><b>21°</b><div class="c">0.0 mm</div></div><div class="h">14:00<div style="font-size:1.1rem">⛅</div><b>22°</b><div class="c">0.0 mm</div></div><div class="h">15:00<div style="font-size:1.1rem">☁️</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">16:00<div style="font-size:1.1rem">☁️</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">17:00<div style="font-size:1.1rem">⛅</div><b>25°</b><div class="c">0.0 mm</div></div><div class="h">18:00<div style="font-size:1.1rem">⛅</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">19:00<div style="font-size:1.1rem">⛅</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">20:00<div style="font-size:1.1rem">⛅</div><b>24°</b><div class="c">0.0 mm</div></div><div class="h">21:00<div style="font-size:1.1rem">⛅</div><b>22°</b><div class="c">0.0 mm</div></div></div>
+      <div class="dias"><div class="d"><span class="sem">Sexta</span><span class="ic">⛅</span><span class="tx">Parcialmente nublado</span><span class="tp"><b>25°</b> / 14°</span><span class="ch">0 mm</span></div><div class="d"><span class="sem">Sábado</span><span class="ic">⛅</span><span class="tx">Parcialmente nublado</span><span class="tp"><b>28°</b> / 14°</span><span class="ch">2.0 mm</span></div><div class="d"><span class="sem">Domingo</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>27°</b> / 19°</span><span class="ch">86.2 mm</span></div><div class="d"><span class="sem">Segunda</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>27°</b> / 18°</span><span class="ch">1.6 mm</span></div><div class="d"><span class="sem">Terça</span><span class="ic">☀️</span><span class="tx">Céu limpo</span><span class="tp"><b>29°</b> / 17°</span><span class="ch">0 mm</span></div><div class="d"><span class="sem">Quarta</span><span class="ic">🌦️</span><span class="tx">Chuva fraca</span><span class="tp"><b>23°</b> / 19°</span><span class="ch">24.2 mm</span></div><div class="d"><span class="sem">Quinta</span><span class="ic">🌦️</span><span class="tx">Pancadas fracas</span><span class="tp"><b>27°</b> / 20°</span><span class="ch">9.4 mm</span></div></div>
+      
+      <div class="sec">
+        <h3>Chuva — histórico e acumulado</h3>
+        <div class="kpis">
+          <div class="k"><div class="n">25.1 mm</div><div class="l">este mês</div></div>
+          <div class="k"><div class="n">235.5 mm</div><div class="l">últimos 30 dias</div></div>
+          <div class="k"><div class="n">1995.7 mm</div><div class="l">no ano</div></div>
+          <div class="k"><div class="n">185.3 mm</div><div class="l">normal de dezembro</div></div>
+        </div>
+        <p style="font-size:.78rem;color:#4b5563;margin-top:9px">
+          +0 mm que os mesmos 30 dias do ano passado</p>
+        <div class="barras"><div class="b " style="height:39px" title="Jan/25: 119.5 mm (normal 146.4)"></div><div class="b " style="height:38px" title="Fev/25: 116.4 mm (normal 128.4)"></div><div class="b " style="height:15px" title="Mar/25: 47.1 mm (normal 86.9)"></div><div class="b " style="height:36px" title="Abr/25: 109.7 mm (normal 158.1)"></div><div class="b " style="height:50px" title="Mai/25: 154.0 mm (normal 255.2)"></div><div class="b " style="height:105px" title="Jun/25: 318.3 mm (normal 233.8)"></div><div class="b " style="height:15px" title="Jul/25: 47.9 mm (normal 152.3)"></div><div class="b " style="height:42px" title="Ago/25: 128.3 mm (normal 139.4)"></div><div class="b " style="height:72px" title="Set/25: 219.6 mm (normal 181.3)"></div><div class="b " style="height:60px" title="Out/25: 183.3 mm (normal 205.3)"></div><div class="b " style="height:46px" title="Nov/25: 139.4 mm (normal 172.2)"></div><div class="b " style="height:110px" title="Dez/25: 332.3 mm (normal 185.3)"></div><div class="b " style="height:26px" title="Jan/26: 79.1 mm (normal 146.4)"></div><div class="b " style="height:31px" title="Fev/26: 95.6 mm (normal 128.4)"></div><div class="b " style="height:39px" title="Mar/26: 119.8 mm (normal 86.9)"></div><div class="b " style="height:49px" title="Abr/26: 150.5 mm (normal 158.1)"></div><div class="b " style="height:56px" title="Mai/26: 171.2 mm (normal 255.2)"></div><div class="b " style="height:41px" title="Jun/26: 126.5 mm (normal 233.8)"></div><div class="b " style="height:109px" title="Jul/26: 331.3 mm (normal 152.3)"></div><div class="b " style="height:73px" title="Ago/26: 222.1 mm (normal 139.4)"></div><div class="b " style="height:66px" title="Set/26: 201.2 mm (normal 181.3)"></div><div class="b " style="height:69px" title="Out/26: 209.9 mm (normal 205.3)"></div><div class="b " style="height:87px" title="Nov/26: 263.4 mm (normal 172.2)"></div><div class="b parcial" style="height:8px" title="Dez/26: 25.1 mm (normal 185.3)"></div></div>
+        <div class="legenda">
+          <span><i style="background:var(--agua)"></i>chuva do mês</span>
+          <span><i style="background:#cbd5e1"></i>normal histórica do mês</span>
+          <span><i style="background:repeating-linear-gradient(45deg,var(--agua),var(--agua) 3px,#8ecfec 3px,#8ecfec 6px)"></i>mês em curso</span>
+        </div>
+      </div>
+    </div>
+
+  <div class="aviso">
+    <b>De onde vem cada número.</b>
+    A <b>previsão</b> é do <a href="https://www.yr.no">yr.no</a>
+    (Instituto Meteorológico da Noruega) para o ponto das duas cidades.
+    O <b>histórico de chuva</b> vem do <b>ERA5 / Open-Meteo</b>, que estima
+    um quadrado de cerca de 9 km — não é leitura de estação.
+    <br><br>
+    <b>A estação da Gross ainda não entra aqui.</b> A plataforma da
+    <b>Ecoflex / QualyAgro</b> guarda os dados da estação da Chapada, mas a API
+    dela responde <code>401 não autorizado</code> para quem não está logado.
+    Enquanto isso não se resolve, a leitura da nossa estação tem de ser vista
+    no site deles ou no app.
+  </div>
+</div>
+
+<footer>
+  Gross Negócios · Chapada e Carazinho, RS<br>
+  Previsão: <a href="https://www.yr.no">yr.no</a> / MET Norway ·
+  Chuva: <a href="https://open-meteo.com">Open-Meteo</a> (ERA5)<br>
+  <span style="opacity:.7">Dados de modelo e de previsão. Não substituem a
+  leitura da estação em campo nem o laudo agronômico.</span>
+</footer>
+</body></html>
