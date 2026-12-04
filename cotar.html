@@ -185,6 +185,13 @@ A Gross não é seguradora e não aprova crédito. Cotação informativa.
 var CRM="https://maestro.adapta.one/webhooks/generic/b58fbd780553b4b89037c78e71e9603d2f9b20399c5c5d51fcc7da645d7608a2?secret=e8608a4ceabe54566d591c8daeb06ac4f6c952d5aa84a3ac46962d819f002934", WA='5554992971084';
 var R={produto:'',produto_txt:'',assunto:'',tipo:'',tipo_txt:'',construcao:'',construcao_txt:''};
 
+// assunto vindo por link (ex.: parceria de feijão da página do Do Sítio)
+try {
+  var _q = new URLSearchParams(location.search);
+  if (_q.get('assunto')) { R.assunto = _q.get('assunto'); R.assunto_url = true; }
+  if (_q.get('titulo')) { R.titulo_url = _q.get('titulo'); }
+} catch (e) {}
+
 function soDig(s){return (s||'').replace(/\D/g,'');}
 
 function ir(n){
@@ -214,6 +221,25 @@ function esc2(el){ marcar(2,el); R.tipo=el.dataset.v;
   R.tipo_txt=el.querySelector('b').textContent; }
 function esc3(el){ marcar(3,el); R.construcao=el.dataset.v;
   R.construcao_txt=el.querySelector('b').textContent; }
+
+// veio por link (parceria, evento)? vai direto ao contacto
+(function(){
+  if(!R.assunto_url) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var t = R.titulo_url || 'Parceria';
+    var h = document.querySelector('h1');
+    if(h) h.textContent = t;
+    var sub = document.querySelector('.sub') || document.querySelector('.lead');
+    if(sub) sub.textContent = 'Deixe o seu nome e WhatsApp. A Gross entra em '
+      + 'contacto para combinar. Sem compromisso.';
+    // esconde o passo 1 e mostra já o formulário
+    var p1 = document.getElementById('p1');
+    if(p1) p1.style.display = 'none';
+    var form = document.getElementById('form');
+    if(form) form.style.display = 'block';
+    if(typeof passo === 'function') { try { passo(4); } catch(e){} }
+  });
+})();
 
 function montarResumo(){
   var r=document.getElementById('resumo');
